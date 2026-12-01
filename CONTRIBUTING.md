@@ -52,7 +52,21 @@ dms ipc call plugins reload timeTracker   # after editing
 process both the QML types of `ui/` and `lib/` components and ES modules: after changing a
 component's properties or signals (or adding a file) reload fails with "Cannot assign to
 non-existent property", and after rebuilding `lib/tracker.mjs` the module may resolve to an error
-object ("Property 'x' of object TypeError"). Run `dms restart` in those cases. Logs: `/run/user/$UID/quickshell/by-id/*/log.log`.
+object ("Property 'x' of object TypeError"). Run `make dms-restart` in those cases. Logs: `/run/user/$UID/quickshell/by-id/*/log.log`.
+
+When home-manager already installs the plugin from the nix store, switch its link instead of
+creating one (`scripts/plugin-link.sh`; `make help` lists the targets):
+
+| Command | What it does |
+|---|---|
+| `make plugin-dev` | link the plugin to this checkout |
+| `make plugin-nix` | link it back to the build of the current home-manager generation |
+| `make plugin-swap` | toggle between the two |
+| `make plugin-status` | show where the link points |
+| `make dms-restart` | restart DMS twice, 2 seconds apart (one restart does not always reload everything) |
+
+The first three restart DMS the same way. `NO_RESTART=1` skips the restart, `RESTART_DELAY`
+changes the pause. The next `home-manager switch` puts the nix store link back anyway.
 
 ## Git hooks
 
