@@ -88,6 +88,7 @@ Plugin data (stored by DMS in `~/.config/dms/plugin_settings.json` under `timeTr
 | `pollInterval`, `historyDays`, `weekStart` | sync and history |
 | `showDescription`, `showProject`, `showTodayWhenIdle`, `barLabelWidth` | bar display (`showTodayWhenIdle` also covers the Control Center tile) |
 | `showTotalsInPopout`, `timerShowProject`, `timerShowTags`, `timerShowBillable` | popout display |
+| `logRequests` | log every HTTP request (method, URL, status, duration) to the shell log; off by default |
 
 ## QML engine constraints
 

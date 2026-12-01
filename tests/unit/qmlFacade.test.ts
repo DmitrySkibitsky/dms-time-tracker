@@ -124,6 +124,7 @@ class FakeXhr {
     opened: [string, string] | null = null;
     headers: Record<string, string> = {};
     sent: string | undefined = undefined;
+    responseHeaders: Record<string, string> = {};
     constructor() {
         FakeXhr.last = this;
     }
@@ -135,6 +136,9 @@ class FakeXhr {
     }
     send(body?: string) {
         this.sent = body;
+    }
+    getResponseHeader(name: string): string | null {
+        return this.responseHeaders[name] ?? null;
     }
     respond(status: number, text: string) {
         this.status = status;
@@ -162,4 +166,24 @@ test("XHR transport turns exceptions into status 0", async () => {
         throw new Error("no XHR");
     });
     assert.deepEqual(await transport({ method: "GET", url: "u", headers: {}, body: null }), { status: 0, body: "Error: no XHR" });
+});
+
+test("XHR transport logs each request without its headers", async () => {
+    const lines: string[] = [];
+    const transport = createXhrTransport(
+        () => new FakeXhr(),
+        line => lines.push(line)
+    );
+    const first = transport({ method: "GET", url: "http://x/a?page=1", headers: { "X-Api-Key": "secret" }, body: null });
+    const firstXhr = FakeXhr.last as FakeXhr;
+    const second = transport({ method: "PUT", url: "http://x/b", headers: { "X-Api-Key": "secret" }, body: "{}" });
+    const secondXhr = FakeXhr.last as FakeXhr;
+    secondXhr.responseHeaders = { "Retry-After": "2", "X-RateLimit-Remaining": "0" };
+    secondXhr.respond(429, "");
+    firstXhr.respond(200, "[]");
+    await Promise.all([first, second]);
+    assert.equal(lines.length, 2);
+    assert.match(lines[0] as string, /^PUT http:\/\/x\/b -> 429 in \d+ ms \(1 in flight\) \[Retry-After: 2, X-RateLimit-Remaining: 0\]$/);
+    assert.match(lines[1] as string, /^GET http:\/\/x\/a\?page=1 -> 200 in \d+ ms \(0 in flight\)$/);
+    assert.ok(lines.every(line => !line.includes("secret")));
 });
