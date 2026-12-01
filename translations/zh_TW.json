@@ -1,0 +1,413 @@
+{
+    "(no description)": {
+        "(no description)": "（無描述）"
+    },
+    "1 day": {
+        "1 day": "1 天"
+    },
+    "1 hour": {
+        "1 hour": "1 小時"
+    },
+    "1 minute": {
+        "1 minute": "1 分鐘"
+    },
+    "1 week": {
+        "1 week": "1 週"
+    },
+    "14 days": {
+        "14 days": "14 天"
+    },
+    "15 minutes": {
+        "15 minutes": "15 分鐘"
+    },
+    "2 minutes": {
+        "2 minutes": "2 分鐘"
+    },
+    "30 days": {
+        "30 days": "30 天"
+    },
+    "30 seconds": {
+        "30 seconds": "30 秒"
+    },
+    "5 minutes": {
+        "5 minutes": "5 分鐘"
+    },
+    "7 days": {
+        "7 days": "7 天"
+    },
+    "Account name": {
+        "Account name": "帳戶名稱"
+    },
+    "Account: %1": {
+        "Account: %1": "帳戶：%1"
+    },
+    "Accounts": {
+        "Accounts": "帳戶"
+    },
+    "Active account": {
+        "Active account": "目前帳戶"
+    },
+    "Add account": {
+        "Add account": "新增帳戶"
+    },
+    "Add time entry": {
+        "Add time entry": "新增時間紀錄"
+    },
+    "Also switchable from the popout header": {
+        "Also switchable from the popout header": "也可在彈出視窗標題列中切換"
+    },
+    "API key": {
+        "API key": "API 金鑰"
+    },
+    "API URL": {
+        "API URL": "API URL"
+    },
+    "Authentication failed: check the API key": {
+        "Authentication failed: check the API key": "驗證失敗：請檢查 API 金鑰"
+    },
+    "Bar": {
+        "Bar": "狀態列"
+    },
+    "Billable": {
+        "Billable": "可計費"
+    },
+    "Billable button": {
+        "Billable button": "可計費按鈕"
+    },
+    "Billable by default": {
+        "Billable by default": "預設可計費"
+    },
+    "Cancel": {
+        "Cancel": "取消"
+    },
+    "Change only for regional or self-hosted Clockify instances.": {
+        "Change only for regional or self-hosted Clockify instances.": "僅在使用區域版或自架的 Clockify 執行個體時變更。"
+    },
+    "Clear cache": {
+        "Clear cache": "清除快取"
+    },
+    "Click again to delete": {
+        "Click again to delete": "再按一下以刪除"
+    },
+    "Click again to delete this account": {
+        "Click again to delete this account": "再按一下以刪除此帳戶"
+    },
+    "Click again to discard the timer": {
+        "Click again to discard the timer": "再按一下以捨棄計時器"
+    },
+    "Connect first to choose a workspace and a default project.": {
+        "Connect first to choose a workspace and a default project.": "請先連線，再選擇工作區和預設專案。"
+    },
+    "Connect your time tracking account in the plugin settings.": {
+        "Connect your time tracking account in the plugin settings.": "請在外掛程式設定中連線您的時間追蹤帳戶。"
+    },
+    "Connected as %1": {
+        "Connected as %1": "已連線為 %1"
+    },
+    "Connecting…": {
+        "Connecting…": "正在連線…"
+    },
+    "Continue": {
+        "Continue": "繼續"
+    },
+    "Date": {
+        "Date": "日期"
+    },
+    "Days of entries shown in the popout": {
+        "Days of entries shown in the popout": "彈出視窗中顯示的紀錄天數"
+    },
+    "Default project": {
+        "Default project": "預設專案"
+    },
+    "Default task": {
+        "Default task": "預設任務"
+    },
+    "Delete": {
+        "Delete": "刪除"
+    },
+    "Delete account": {
+        "Delete account": "刪除帳戶"
+    },
+    "Description": {
+        "Description": "描述"
+    },
+    "Discard timer": {
+        "Discard timer": "捨棄計時器"
+    },
+    "Duplicate": {
+        "Duplicate": "複製"
+    },
+    "Duration": {
+        "Duration": "時長"
+    },
+    "e.g. Work": {
+        "e.g. Work": "例如：工作"
+    },
+    "Edit": {
+        "Edit": "編輯"
+    },
+    "Edit time entry": {
+        "Edit time entry": "編輯時間紀錄"
+    },
+    "Enable the plugin to connect.": {
+        "Enable the plugin to connect.": "啟用外掛程式以進行連線。"
+    },
+    "End": {
+        "End": "結束"
+    },
+    "Enter a valid end time": {
+        "Enter a valid end time": "請輸入有效的結束時間"
+    },
+    "Enter a valid start time": {
+        "Enter a valid start time": "請輸入有效的開始時間"
+    },
+    "Enter an end time": {
+        "Enter an end time": "請輸入結束時間"
+    },
+    "Enter the date as YYYY-MM-DD": {
+        "Enter the date as YYYY-MM-DD": "請以 YYYY-MM-DD 格式輸入日期"
+    },
+    "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": {
+        "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": "重新取得此帳戶的專案、標籤和任務，例如在新增專案之後。"
+    },
+    "Fill in the required fields to connect.": {
+        "Fill in the required fields to connect.": "請填寫必填欄位以進行連線。"
+    },
+    "Generate it in Clockify → Profile settings → API → Generate.": {
+        "Generate it in Clockify → Profile settings → API → Generate.": "在 Clockify → 個人資料設定 → API → Generate 中產生。"
+    },
+    "Hidden fields still use their defaults: the default project and the billable setting above.": {
+        "Hidden fields still use their defaults: the default project and the billable setting above.": "隱藏的欄位仍會使用預設值：上方的預設專案和可計費設定。"
+    },
+    "History": {
+        "History": "歷史紀錄"
+    },
+    "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
+        "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "此帳戶的專案、標籤和任務的重複使用時長，Shell 重新啟動後依然有效。時間越長，在 API 限額較低的方案（如 Clockify Free）上越能節省請求。"
+    },
+    "How often to pick up changes made in other apps": {
+        "How often to pick up changes made in other apps": "從其他應用程式取得變更的頻率"
+    },
+    "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": {
+        "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": "在計時器未執行時顯示於狀態列和 Control Center 磚上。關閉後可避免其出現在螢幕截圖和錄影中。"
+    },
+    "In the popout header": {
+        "In the popout header": "在彈出視窗標題列中"
+    },
+    "Keep projects and tags": {
+        "Keep projects and tags": "保留專案和標籤"
+    },
+    "Label width": {
+        "Label width": "標籤寬度"
+    },
+    "Log requests": {
+        "Log requests": "記錄請求日誌"
+    },
+    "Longer descriptions and project names are cut off with an ellipsis": {
+        "Longer descriptions and project names are cut off with an ellipsis": "過長的描述和專案名稱將以省略號截斷"
+    },
+    "Medium": {
+        "Medium": "中等"
+    },
+    "Monday": {
+        "Monday": "星期一"
+    },
+    "Narrow": {
+        "Narrow": "窄"
+    },
+    "New timers and entries start as billable. Also remembered when you switch it on the timer.": {
+        "New timers and entries start as billable. Also remembered when you switch it on the timer.": "新的計時器和紀錄預設為可計費。在計時器上切換時也會記住此設定。"
+    },
+    "No matching tags": {
+        "No matching tags": "沒有相符的標籤"
+    },
+    "No project": {
+        "No project": "無專案"
+    },
+    "No task": {
+        "No task": "無任務"
+    },
+    "No time entries yet": {
+        "No time entries yet": "尚無時間紀錄"
+    },
+    "No timer is running": {
+        "No timer is running": "沒有正在執行的計時器"
+    },
+    "Non-billable": {
+        "Non-billable": "不可計費"
+    },
+    "Not connected to the time tracking service": {
+        "Not connected to the time tracking service": "未連線到時間追蹤服務"
+    },
+    "Not tracking": {
+        "Not tracking": "未在計時"
+    },
+    "Not tracking · today %1": {
+        "Not tracking · today %1": "未在計時 · 今天 %1"
+    },
+    "Off": {
+        "Off": "關閉"
+    },
+    "Open settings": {
+        "Open settings": "開啟設定"
+    },
+    "Popout": {
+        "Popout": "彈出視窗"
+    },
+    "Preselected for new timers and quick starts (right click on the bar, IPC)": {
+        "Preselected for new timers and quick starts (right click on the bar, IPC)": "新計時器和快速啟動（在狀態列按右鍵、IPC）時預先選取"
+    },
+    "Project": {
+        "Project": "專案"
+    },
+    "Project field": {
+        "Project field": "專案欄位"
+    },
+    "Reconnect": {
+        "Reconnect": "重新連線"
+    },
+    "Retry": {
+        "Retry": "重試"
+    },
+    "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": {
+        "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": "在狀態列小工具上按右鍵可啟動或停止計時器。指令：dms ipc call timetracker toggle | start <description> | stop | continueLast | status"
+    },
+    "Save": {
+        "Save": "儲存"
+    },
+    "Search tags": {
+        "Search tags": "搜尋標籤"
+    },
+    "Select a project": {
+        "Select a project": "選擇專案"
+    },
+    "Select tags": {
+        "Select tags": "選擇標籤"
+    },
+    "Service": {
+        "Service": "服務"
+    },
+    "Settings": {
+        "Settings": "設定"
+    },
+    "Show description": {
+        "Show description": "顯示描述"
+    },
+    "Show project": {
+        "Show project": "顯示專案"
+    },
+    "Show today's and this week's totals": {
+        "Show today's and this week's totals": "顯示今天和本週的合計"
+    },
+    "Show today's total": {
+        "Show today's total": "顯示今天的合計"
+    },
+    "Show what you're working on next to the running time": {
+        "Show what you're working on next to the running time": "在計時旁顯示您正在進行的工作"
+    },
+    "Something went wrong": {
+        "Something went wrong": "發生錯誤"
+    },
+    "Start": {
+        "Start": "開始"
+    },
+    "Started at %1": {
+        "Started at %1": "開始於 %1"
+    },
+    "Stop": {
+        "Stop": "停止"
+    },
+    "Sunday": {
+        "Sunday": "星期日"
+    },
+    "Sync interval": {
+        "Sync interval": "同步間隔"
+    },
+    "Sync now": {
+        "Sync now": "立即同步"
+    },
+    "Tags": {
+        "Tags": "標籤"
+    },
+    "Tags field": {
+        "Tags field": "標籤欄位"
+    },
+    "Task": {
+        "Task": "任務"
+    },
+    "The end must be after the start": {
+        "The end must be after the start": "結束時間必須晚於開始時間"
+    },
+    "The entry no longer exists": {
+        "The entry no longer exists": "該紀錄已不存在"
+    },
+    "The service is unreachable": {
+        "The service is unreachable": "無法存取服務"
+    },
+    "The start time can't be in the future": {
+        "The start time can't be in the future": "開始時間不能晚於目前時間"
+    },
+    "The Time Tracker background service isn't running. Re-enable the plugin.": {
+        "The Time Tracker background service isn't running. Re-enable the plugin.": "Time Tracker 背景服務未執行。請重新啟用外掛程式。"
+    },
+    "This workspace requires a description": {
+        "This workspace requires a description": "此工作區要求填寫描述"
+    },
+    "This workspace requires a project": {
+        "This workspace requires a project": "此工作區要求選擇專案"
+    },
+    "This workspace requires a task": {
+        "This workspace requires a task": "此工作區要求選擇任務"
+    },
+    "This workspace requires at least one tag": {
+        "This workspace requires at least one tag": "此工作區要求至少選擇一個標籤"
+    },
+    "Time Tracker": {
+        "Time Tracker": "Time Tracker"
+    },
+    "Time tracking service to connect to": {
+        "Time tracking service to connect to": "要連線的時間追蹤服務"
+    },
+    "Today": {
+        "Today": "今天"
+    },
+    "Today %1 · This week %2": {
+        "Today %1 · This week %2": "今天 %1 · 本週 %2"
+    },
+    "Too many requests, try again later": {
+        "Too many requests, try again later": "請求過多，請稍後再試"
+    },
+    "Tracking": {
+        "Tracking": "計時"
+    },
+    "Troubleshooting": {
+        "Troubleshooting": "疑難排解"
+    },
+    "Very narrow": {
+        "Very narrow": "很窄"
+    },
+    "Week starts on": {
+        "Week starts on": "每週開始於"
+    },
+    "What are you working on?": {
+        "What are you working on?": "您在做什麼？"
+    },
+    "What are you working on? (required)": {
+        "What are you working on? (required)": "您在做什麼？（必填）"
+    },
+    "Where entries are tracked": {
+        "Where entries are tracked": "記錄時間的位置"
+    },
+    "Wide": {
+        "Wide": "寬"
+    },
+    "Workspace": {
+        "Workspace": "工作區"
+    },
+    "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": {
+        "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": "將傳送至服務的每個請求及其狀態和耗時寫入 Shell 日誌。API 金鑰絕不會被記錄。"
+    },
+    "Yesterday": {
+        "Yesterday": "昨天"
+    }
+}
