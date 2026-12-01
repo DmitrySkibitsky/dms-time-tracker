@@ -73,7 +73,8 @@ export function configFromPluginData(pluginData: PluginData) {
         defaultTaskId: account.defaultTaskId,
         defaultBillable: account.defaultBillable,
         historyDays: num(pluginData?.historyDays, DEFAULT_CONFIG.historyDays),
-        weekStart: num(pluginData?.weekStart, DEFAULT_CONFIG.weekStart)
+        weekStart: num(pluginData?.weekStart, DEFAULT_CONFIG.weekStart),
+        catalogueTtlMs: num(pluginData?.catalogueCacheMinutes, DEFAULT_CONFIG.catalogueTtlMs / 60_000) * 60_000
     };
 }
 

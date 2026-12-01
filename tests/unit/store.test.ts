@@ -1,7 +1,16 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { emptyDraft } from "../../src/core/entries.ts";
-import { CATALOGUE_TTL_MS, liveTotal, type ResultCode, type StoreState, TrackerStore } from "../../src/core/store.ts";
+import {
+    CATALOGUE_TTL_MS,
+    type CatalogueStorage,
+    liveTotal,
+    type ResultCode,
+    STORED_CATALOGUE_MAX_AGE_MS,
+    type StoreState,
+    TrackerStore
+} from "../../src/core/store.ts";
+import type { Transport } from "../../src/core/types.ts";
 import { providers } from "../../src/providers/registry.ts";
 import { createClockifyFake, FAKE_API_KEY } from "../fakes/clockifyFake.ts";
 
@@ -10,15 +19,18 @@ const MIN = 60_000;
 // Wednesday 2024-05-15 12:00 UTC (tests run with TZ=UTC).
 const NOON = Date.UTC(2024, 4, 15, 12);
 
-function setup(options: { apiKey?: string; workspaceId?: string; defaultProjectId?: string } = {}) {
+function setup(
+    options: { apiKey?: string; workspaceId?: string; defaultProjectId?: string; storage?: CatalogueStorage; transport?: Transport } = {}
+) {
     const fake = createClockifyFake();
     let now = NOON;
     const changes: StoreState[] = [];
     const errors: { message: string; code: ResultCode }[] = [];
     const store = new TrackerStore({
         providers,
-        transport: fake.transport,
+        transport: options.transport ?? fake.transport,
         now: () => now,
+        ...(options.storage ? { catalogueStorage: options.storage } : {}),
         onChange: s => changes.push(s),
         onError: (message, code) => errors.push({ message, code })
     });
@@ -419,4 +431,103 @@ test("history length is configurable and clamped", async () => {
     assert.equal(t.store.state.entries.length, 0);
     await t.store.configure({ historyDays: 1000 });
     assert.equal(t.store.currentConfig.historyDays, 90);
+});
+
+function memoryStorage() {
+    let value: Record<string, unknown> = {};
+    return {
+        storage: {
+            read: () => value,
+            write: (next: Record<string, unknown>) => {
+                value = JSON.parse(JSON.stringify(next)) as Record<string, unknown>;
+            }
+        } satisfies CatalogueStorage,
+        get value() {
+            return value;
+        }
+    };
+}
+
+const catalogueRequests = (paths: string[]) => paths.filter(p => /\/(workspaces|projects|tags)$/.test(p) || p.endsWith("/tasks"));
+
+test("stored catalogues survive a restart and hold no credentials", async () => {
+    const stored = memoryStorage();
+    const first = setup({ storage: stored.storage, defaultProjectId: "p-web" });
+    await first.configure();
+    await first.store.loadTasks("p-web");
+    assert.equal(Object.keys(stored.value).length, 1);
+    assert.ok(!JSON.stringify(stored.value).includes(FAKE_API_KEY), "the API key is not stored");
+
+    // A new store (shell restart) with the same storage.
+    const second = setup({ storage: stored.storage, defaultProjectId: "p-web" });
+    await second.configure();
+    const paths = second.fake.state.requests.map(r => r.path);
+    assert.deepEqual(catalogueRequests(paths), [], "no workspace, project, tag or task requests");
+    assert.equal(second.store.state.status, "ready");
+    assert.deepEqual(
+        second.store.state.projects.map(p => p.id),
+        ["p-int", "p-web"]
+    );
+    assert.ok((second.store.state.tasks["p-web"] ?? []).length > 0, "tasks come from the stored catalogue");
+});
+
+test("the catalogue lifetime is configurable", async () => {
+    const stored = memoryStorage();
+    const first = setup({ storage: stored.storage });
+    await first.configure();
+
+    const second = setup({ storage: stored.storage });
+    second.advance(CATALOGUE_TTL_MS + 1);
+    await second.store.configure({ catalogueTtlMs: 7 * 24 * HOUR });
+    await second.configure();
+    assert.deepEqual(catalogueRequests(second.fake.state.requests.map(r => r.path)), [], "a week-long cache is still fresh");
+
+    const third = setup({ storage: stored.storage });
+    third.advance(CATALOGUE_TTL_MS + 1);
+    await third.configure();
+    assert.ok(
+        third.fake.state.requests.some(r => r.path === "/workspaces"),
+        "the default lifetime expired"
+    );
+});
+
+test("over the rate limit an outdated catalogue is used, and error recovery keeps the cache", async () => {
+    const stored = memoryStorage();
+    const first = setup({ storage: stored.storage });
+    await first.configure();
+
+    let limited = true;
+    const fake = createClockifyFake();
+    const transport: Transport = request =>
+        limited && /\/(projects|tags)\?/.test(request.url)
+            ? Promise.resolve({ status: 429, body: JSON.stringify({ message: "Too many requests!" }) })
+            : fake.transport(request);
+    const second = setup({ storage: stored.storage, transport });
+    second.advance(STORED_CATALOGUE_MAX_AGE_MS - HOUR);
+    await second.configure();
+    assert.equal(second.store.state.status, "ready");
+    assert.deepEqual(
+        second.store.state.projects.map(p => p.id),
+        ["p-int", "p-web"]
+    );
+
+    // Without anything cached the rate limit is an error; polling then retries without forcing.
+    const empty = setup({ transport });
+    await empty.configure();
+    assert.equal(empty.store.state.status, "error");
+    assert.equal(empty.store.state.errorKind, "rate-limit");
+    limited = false;
+    assert.ok((await empty.store.refresh()).ok);
+    assert.equal(empty.store.state.status, "ready");
+});
+
+test("clearing the cache refetches and empties the storage", async () => {
+    const stored = memoryStorage();
+    const t = setup({ storage: stored.storage });
+    await t.configure();
+    const before = t.fake.state.requests.length;
+    assert.ok((await t.store.clearCache()).ok);
+    assert.ok(t.fake.state.requests.slice(before).some(r => r.path === "/workspaces"));
+    assert.equal(Object.keys(stored.value).length, 1, "the fresh catalogue is stored again");
+    assert.equal(t.store.state.status, "ready");
 });

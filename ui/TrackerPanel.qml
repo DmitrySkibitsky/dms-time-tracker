@@ -225,7 +225,8 @@ Item {
                 visible: panel.status === "error"
                 text: I18n.trFor("timeTracker", "Retry")
                 iconName: "refresh"
-                onClicked: panel.service.reload()
+                // Keeps cached projects and tags: refetching them is what a rate limit refuses.
+                onClicked: panel.service.reload(false)
             }
 
             DButton {

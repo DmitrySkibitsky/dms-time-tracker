@@ -2,11 +2,23 @@
     "(no description)": {
         "(no description)": "(без описания)"
     },
+    "1 day": {
+        "1 day": "1 день"
+    },
+    "1 hour": {
+        "1 hour": "1 час"
+    },
     "1 minute": {
         "1 minute": "1 минута"
     },
+    "1 week": {
+        "1 week": "1 неделя"
+    },
     "14 days": {
         "14 days": "14 дней"
+    },
+    "15 minutes": {
+        "15 minutes": "15 минут"
     },
     "2 minutes": {
         "2 minutes": "2 минуты"
@@ -70,6 +82,9 @@
     },
     "Change only for regional or self-hosted Clockify instances.": {
         "Change only for regional or self-hosted Clockify instances.": "Меняйте только для региональных или self-hosted инстансов Clockify."
+    },
+    "Clear cache": {
+        "Clear cache": "Очистить кэш"
     },
     "Click again to delete": {
         "Click again to delete": "Нажмите ещё раз, чтобы удалить"
@@ -152,6 +167,9 @@
     "Enter the date as YYYY-MM-DD": {
         "Enter the date as YYYY-MM-DD": "Введите дату в формате ГГГГ-ММ-ДД"
     },
+    "Fetch projects, tags and tasks again, e.g. after adding a project.": {
+        "Fetch projects, tags and tasks again, e.g. after adding a project.": "Заново загрузить проекты, теги и задачи, например после добавления проекта."
+    },
     "Fill in the required fields to connect.": {
         "Fill in the required fields to connect.": "Заполните обязательные поля, чтобы подключиться."
     },
@@ -164,6 +182,9 @@
     "History": {
         "History": "История"
     },
+    "How long projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
+        "How long projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "Сколько времени повторно используются проекты, теги и задачи, в том числе после перезапуска оболочки. Чем дольше, тем меньше запросов на тарифах с низким лимитом API, например Clockify Free."
+    },
     "How often to pick up changes made in other apps": {
         "How often to pick up changes made in other apps": "Как часто подтягивать изменения из других приложений"
     },
@@ -172,6 +193,9 @@
     },
     "In the popout header": {
         "In the popout header": "В заголовке всплывающего окна"
+    },
+    "Keep projects and tags": {
+        "Keep projects and tags": "Хранить проекты и теги"
     },
     "Label width": {
         "Label width": "Ширина подписи"
