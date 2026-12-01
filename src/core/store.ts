@@ -406,10 +406,15 @@ export class TrackerStore {
         return [this.config.accountId, this.config.providerId, settings, this.config.workspaceId].join("\u0000");
     }
 
-    /** Forgets every cached catalogue, in memory and stored, and loads the account afresh. */
+    /** Forgets the active account's cached catalogue, in memory and stored, and loads it afresh. */
     clearCache(): Promise<ActionResult> {
-        this.catalogues.clear();
-        this.writeStorage({});
+        const key = this.cacheKey();
+        this.catalogues.delete(key);
+        const stored = this.readStorage();
+        if (hashKey(key) in stored) {
+            const { [hashKey(key)]: _removed, ...rest } = stored;
+            this.writeStorage(rest);
+        }
         return this.provider ? this.reload(true) : Promise.resolve(OK);
     }
 

@@ -420,6 +420,47 @@ PluginSettings {
             })
     }
 
+    DDropdown {
+        width: parent.width
+        text: I18n.trFor("timeTracker", "Keep projects and tags")
+        description: I18n.trFor("timeTracker", "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.")
+        options: [I18n.trFor("timeTracker", "15 minutes"), I18n.trFor("timeTracker", "1 hour"), I18n.trFor("timeTracker", "1 day"), I18n.trFor("timeTracker", "1 week")]
+        optionValues: ["15", "60", "1440", "10080"]
+        Binding on currentValue {
+            value: String(root.account.catalogueCacheMinutes)
+        }
+        onValueChanged: value => {
+            if (value && Number(value) !== root.account.catalogueCacheMinutes)
+                root.patchAccount({
+                    catalogueCacheMinutes: Number(value)
+                });
+        }
+    }
+
+    Row {
+        width: parent.width
+        spacing: Theme.spacingS
+
+        StyledText {
+            width: parent.width - clearCache.width - parent.spacing
+            anchors.verticalCenter: parent.verticalCenter
+            text: I18n.trFor("timeTracker", "Fetch this account's projects, tags and tasks again, e.g. after adding a project.")
+            font.pixelSize: Theme.fontSizeSmall
+            color: Theme.surfaceVariantText
+            wrapMode: Text.WordWrap
+        }
+
+        DButton {
+            id: clearCache
+
+            anchors.verticalCenter: parent.verticalCenter
+            enabled: !!root.service && root.service.status !== "unconfigured"
+            text: I18n.trFor("timeTracker", "Clear cache")
+            variant: "tonal"
+            onClicked: root.service.clearCache()
+        }
+    }
+
     SelectionSetting {
         settingKey: "pollInterval"
         label: I18n.trFor("timeTracker", "Sync interval")
@@ -447,55 +488,6 @@ PluginSettings {
             }
         ]
         defaultValue: "60"
-    }
-
-    SelectionSetting {
-        settingKey: "catalogueCacheMinutes"
-        label: I18n.trFor("timeTracker", "Keep projects and tags")
-        description: I18n.trFor("timeTracker", "How long projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.")
-        options: [
-            {
-                label: I18n.trFor("timeTracker", "15 minutes"),
-                value: "15"
-            },
-            {
-                label: I18n.trFor("timeTracker", "1 hour"),
-                value: "60"
-            },
-            {
-                label: I18n.trFor("timeTracker", "1 day"),
-                value: "1440"
-            },
-            {
-                label: I18n.trFor("timeTracker", "1 week"),
-                value: "10080"
-            }
-        ]
-        defaultValue: "15"
-    }
-
-    Row {
-        width: parent.width
-        spacing: Theme.spacingS
-
-        StyledText {
-            width: parent.width - clearCache.width - parent.spacing
-            anchors.verticalCenter: parent.verticalCenter
-            text: I18n.trFor("timeTracker", "Fetch projects, tags and tasks again, e.g. after adding a project.")
-            font.pixelSize: Theme.fontSizeSmall
-            color: Theme.surfaceVariantText
-            wrapMode: Text.WordWrap
-        }
-
-        DButton {
-            id: clearCache
-
-            anchors.verticalCenter: parent.verticalCenter
-            enabled: !!root.service && root.service.status !== "unconfigured"
-            text: I18n.trFor("timeTracker", "Clear cache")
-            variant: "tonal"
-            onClicked: root.service.clearCache()
-        }
     }
 
     SelectionSetting {

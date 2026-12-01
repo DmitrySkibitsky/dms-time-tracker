@@ -521,13 +521,28 @@ test("over the rate limit an outdated catalogue is used, and error recovery keep
     assert.equal(empty.store.state.status, "ready");
 });
 
-test("clearing the cache refetches and empties the storage", async () => {
+test("clearing the cache refetches the active account only", async () => {
     const stored = memoryStorage();
     const t = setup({ storage: stored.storage });
-    await t.configure();
+    const a = { accountId: "a", providerId: "clockify", settings: { apiKey: FAKE_API_KEY } };
+    const b = { accountId: "b", providerId: "clockify", settings: { apiKey: FAKE_API_KEY } };
+    await t.store.configure(a);
+    await t.store.configure(b);
+    const keys = Object.keys(stored.value);
+    assert.equal(keys.length, 2);
+    const storedA = JSON.stringify(stored.value[keys[0] as string]);
+
+    t.advance(MIN);
     const before = t.fake.state.requests.length;
     assert.ok((await t.store.clearCache()).ok);
-    assert.ok(t.fake.state.requests.slice(before).some(r => r.path === "/workspaces"));
-    assert.equal(Object.keys(stored.value).length, 1, "the fresh catalogue is stored again");
+    assert.ok(
+        t.fake.state.requests.slice(before).some(r => r.path === "/workspaces"),
+        "account b is refetched"
+    );
+    assert.equal(JSON.stringify(stored.value[keys[0] as string]), storedA, "account a's catalogue is kept");
     assert.equal(t.store.state.status, "ready");
+
+    const switchBack = t.fake.state.requests.length;
+    await t.store.configure(a);
+    assert.deepEqual(catalogueRequests(t.fake.state.requests.slice(switchBack).map(r => r.path)), [], "account a still uses its cache");
 });

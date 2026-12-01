@@ -57,7 +57,15 @@ test("configFromPluginData uses the active account", () => {
     const data = {
         accounts: [
             { id: "a", name: "Personal", provider: "clockify", settings: { apiKey: "k1" }, workspaceId: "w1", defaultBillable: false },
-            { id: "b", name: "Work", provider: "clockify", settings: { apiKey: "k2" }, workspaceId: "w2", defaultBillable: true }
+            {
+                id: "b",
+                name: "Work",
+                provider: "clockify",
+                settings: { apiKey: "k2" },
+                workspaceId: "w2",
+                defaultBillable: true,
+                catalogueCacheMinutes: 1440
+            }
         ],
         activeAccount: "b",
         // Legacy keys are ignored once accounts exist.
@@ -68,6 +76,7 @@ test("configFromPluginData uses the active account", () => {
     assert.equal(config.settings.apiKey, "k2");
     assert.equal(config.workspaceId, "w2");
     assert.equal(config.defaultBillable, true);
+    assert.equal(config.catalogueTtlMs, 24 * 3_600_000, "the active account's catalogue lifetime");
     assert.equal(configFromPluginData({ ...data, activeAccount: "gone" }).accountId, "a", "unknown active id falls back to the first");
 });
 
