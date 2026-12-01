@@ -56,10 +56,16 @@ Rectangle {
         if (running) {
             report(service.stop());
         } else {
+            const description = descField.text;
+            // Kept in the draft so a failed start doesn't lose it.
+            service.setDraft({
+                description: description
+            });
             report(service.start({
-                description: descField.text
+                description: description
             }));
-            descField.text = "";
+            // Unfocused, the field follows the form and shows the started entry's description.
+            descField.setFocus(false);
         }
     }
 
@@ -135,7 +141,7 @@ Rectangle {
             placeholderText: card.requirements.description ? I18n.trFor("timeTracker", "What are you working on? (required)") : I18n.trFor("timeTracker", "What are you working on?")
             showClearButton: true
             onAccepted: {
-                // While running, Enter saves the description and leaves the field.
+                // Enter saves the description (or starts the timer) and leaves the field.
                 if (card.running) {
                     card.commitDescription();
                     descField.setFocus(false);
