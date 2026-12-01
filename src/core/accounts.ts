@@ -17,7 +17,12 @@ export interface Account {
     defaultProjectId: string;
     defaultTaskId: string;
     defaultBillable: boolean;
+    /** How long its projects, tags and tasks are reused, e.g. longer on a plan with a low API limit. */
+    catalogueCacheMinutes: number;
 }
+
+/** Catalogue lifetime of accounts that don't set one. */
+export const DEFAULT_CATALOGUE_CACHE_MINUTES = 15;
 
 /** Account fields the UI may change. */
 export type AccountPatch = Partial<Omit<Account, "id" | "settings">> & { settings?: ProviderSettings };
@@ -34,6 +39,19 @@ function bool(value: unknown): boolean {
     return value === true || value === "true";
 }
 
+function minutes(value: unknown, fallback: number): number {
+    const n = Number(value);
+    return value !== "" && value !== null && value !== undefined && Number.isFinite(n) && n >= 0 ? n : fallback;
+}
+
+/**
+ * Catalogue lifetime for accounts without their own: a plugin-wide `catalogueCacheMinutes`
+ * (an earlier layout of this setting) or the default.
+ */
+function fallbackCacheMinutes(data: PluginData): number {
+    return minutes(data?.catalogueCacheMinutes, DEFAULT_CATALOGUE_CACHE_MINUTES);
+}
+
 /** Fills missing provider settings with their defaults. */
 export function withSettingDefaults(settings: ProviderSettings, descriptor: ProviderDescriptor | null): ProviderSettings {
     const out: ProviderSettings = {};
@@ -47,7 +65,7 @@ export function withSettingDefaults(settings: ProviderSettings, descriptor: Prov
     return out;
 }
 
-function sanitize(raw: unknown, index: number): Account | null {
+function sanitize(raw: unknown, index: number, cacheMinutes: number): Account | null {
     if (!raw || typeof raw !== "object") return null;
     const r = raw as Record<string, unknown>;
     const settings: ProviderSettings = {};
@@ -64,7 +82,8 @@ function sanitize(raw: unknown, index: number): Account | null {
         workspaceId: str(r.workspaceId),
         defaultProjectId: str(r.defaultProjectId),
         defaultTaskId: str(r.defaultTaskId),
-        defaultBillable: bool(r.defaultBillable)
+        defaultBillable: bool(r.defaultBillable),
+        catalogueCacheMinutes: minutes(r.catalogueCacheMinutes, cacheMinutes)
     };
 }
 
@@ -87,7 +106,8 @@ export function legacyAccount(data: PluginData, defaultProvider: string, provide
         workspaceId: str(data?.workspaceId),
         defaultProjectId: str(data?.defaultProjectId),
         defaultTaskId: str(data?.defaultTaskId),
-        defaultBillable: bool(data?.defaultBillable)
+        defaultBillable: bool(data?.defaultBillable),
+        catalogueCacheMinutes: fallbackCacheMinutes(data)
     };
 }
 
@@ -99,7 +119,8 @@ export interface AccountContext {
 /** The configured accounts; the legacy single-account layout is migrated on the fly. */
 export function listAccounts(data: PluginData, ctx: AccountContext): Account[] {
     const stored = toArray(data?.accounts);
-    const accounts = stored.map(sanitize).filter((a): a is Account => a !== null);
+    const cacheMinutes = fallbackCacheMinutes(data);
+    const accounts = stored.map((raw, i) => sanitize(raw, i, cacheMinutes)).filter((a): a is Account => a !== null);
     const seen = new Set<string>();
     const unique = accounts.filter(a => {
         if (seen.has(a.id)) return false;
@@ -163,7 +184,8 @@ export function newAccount(accounts: readonly Account[], provider: ProviderDescr
         workspaceId: "",
         defaultProjectId: "",
         defaultTaskId: "",
-        defaultBillable: false
+        defaultBillable: false,
+        catalogueCacheMinutes: DEFAULT_CATALOGUE_CACHE_MINUTES
     };
 }
 

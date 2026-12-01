@@ -82,14 +82,19 @@ Plugin data (stored by DMS in `~/.config/dms/plugin_settings.json` under `timeTr
 
 | Key | Meaning |
 |---|---|
-| `accounts` | list of accounts: `{id, name, provider, settings: {apiKey, baseUrl, …}, workspaceId, defaultProjectId, defaultTaskId, defaultBillable}` (`defaultBillable` is also saved when the billable button is toggled) |
+| `accounts` | list of accounts: `{id, name, provider, settings: {apiKey, baseUrl, …}, workspaceId, defaultProjectId, defaultTaskId, defaultBillable, catalogueCacheMinutes}` (`defaultBillable` is also saved when the billable button is toggled) |
 | `activeAccount` | id of the account in use |
 | `provider`, `<provider>.<field>`, `workspaceId`, … | pre-accounts layout; read as one account until `accounts` is first saved (`src/core/accounts.ts`) |
 | `pollInterval`, `historyDays`, `weekStart` | sync and history |
-| `catalogueCacheMinutes` | how long projects, tags and tasks are reused (default 15); they are stored in the DMS plugin state (`~/.local/state/DankMaterialShell/plugins/timeTracker_state.json`, key `catalogues`) and survive restarts |
 | `showDescription`, `showProject`, `showTodayWhenIdle`, `barLabelWidth` | bar display (`showTodayWhenIdle` also covers the Control Center tile) |
 | `showTotalsInPopout`, `timerShowProject`, `timerShowTags`, `timerShowBillable` | popout display |
 | `logRequests` | log every HTTP request (method, URL, status, duration) to the shell log; off by default |
+
+An account's `catalogueCacheMinutes` (default 15; a plugin-wide value of the same name from an
+earlier layout is used when an account has none) is how long its projects, tags and tasks are
+reused. They are kept per account, under a hash that holds no credentials, in the DMS plugin
+state (`~/.local/state/DankMaterialShell/plugins/timeTracker_state.json`, key `catalogues`), so
+they survive restarts; over the rate limit an older copy (up to 30 days) stands in.
 
 ## QML engine constraints
 

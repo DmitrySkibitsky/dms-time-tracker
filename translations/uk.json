@@ -167,8 +167,8 @@
     "Enter the date as YYYY-MM-DD": {
         "Enter the date as YYYY-MM-DD": "Введіть дату у форматі РРРР-ММ-ДД"
     },
-    "Fetch projects, tags and tasks again, e.g. after adding a project.": {
-        "Fetch projects, tags and tasks again, e.g. after adding a project.": "Заново завантажити проєкти, теги й завдання, наприклад після додавання проєкту."
+    "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": {
+        "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": "Заново завантажити проєкти, теги й завдання цього акаунта, наприклад після додавання проєкту."
     },
     "Fill in the required fields to connect.": {
         "Fill in the required fields to connect.": "Заповніть обов'язкові поля, щоб підключитися."
@@ -182,8 +182,8 @@
     "History": {
         "History": "Історія"
     },
-    "How long projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
-        "How long projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "Скільки часу повторно використовуються проєкти, теги й завдання, зокрема після перезапуску оболонки. Що довше, то менше запитів на тарифах із низьким лімітом API, наприклад Clockify Free."
+    "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
+        "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "Скільки часу повторно використовуються проєкти, теги й завдання цього акаунта, зокрема після перезапуску оболонки. Що довше, то менше запитів на тарифах із низьким лімітом API, наприклад Clockify Free."
     },
     "How often to pick up changes made in other apps": {
         "How often to pick up changes made in other apps": "Як часто підтягувати зміни з інших застосунків"

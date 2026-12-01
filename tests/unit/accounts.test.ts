@@ -25,6 +25,7 @@ function account(id: string, extra: Partial<Account> = {}): Account {
         defaultProjectId: "",
         defaultTaskId: "",
         defaultBillable: false,
+        catalogueCacheMinutes: 15,
         ...extra
     };
 }
@@ -113,4 +114,27 @@ test("withSettingDefaults fills empty fields from the descriptor", () => {
         baseUrl: "https://api.clockify.me/api/v1"
     });
     assert.deepEqual(withSettingDefaults({ x: "1" }, null), { x: "1" });
+});
+
+test("each account has its own catalogue lifetime", () => {
+    const list = listAccounts(
+        {
+            accounts: [
+                { id: "free", provider: "clockify", catalogueCacheMinutes: 1440 },
+                { id: "paid", provider: "clockify" },
+                { id: "bad", provider: "clockify", catalogueCacheMinutes: "soon" }
+            ]
+        },
+        ctx
+    );
+    assert.deepEqual(
+        list.map(a => a.catalogueCacheMinutes),
+        [1440, 15, 15]
+    );
+    assert.equal(
+        listAccounts({ accounts: [{ id: "a", provider: "clockify" }], catalogueCacheMinutes: "60" }, ctx)[0]?.catalogueCacheMinutes,
+        60,
+        "a plugin-wide value applies to accounts without their own"
+    );
+    assert.equal(listAccounts({ catalogueCacheMinutes: "10080" }, ctx)[0]?.catalogueCacheMinutes, 10080, "legacy single account");
 });
