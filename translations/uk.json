@@ -176,6 +176,9 @@
     "Label width": {
         "Label width": "Ширина підпису"
     },
+    "Log requests": {
+        "Log requests": "Логувати запити"
+    },
     "Longer descriptions and project names are cut off with an ellipsis": {
         "Longer descriptions and project names are cut off with an ellipsis": "Довгі описи й назви проєктів обрізаються трикрапкою"
     },
@@ -353,6 +356,9 @@
     "Tracking": {
         "Tracking": "Облік часу"
     },
+    "Troubleshooting": {
+        "Troubleshooting": "Діагностика"
+    },
     "Very narrow": {
         "Very narrow": "Дуже вузька"
     },
@@ -373,6 +379,9 @@
     },
     "Workspace": {
         "Workspace": "Робочий простір"
+    },
+    "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": {
+        "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": "Записує кожен запит до сервісу, його статус і тривалість у лог оболонки. API-ключ у лог не потрапляє."
     },
     "Yesterday": {
         "Yesterday": "Учора"

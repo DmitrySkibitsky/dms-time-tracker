@@ -176,6 +176,9 @@
     "Label width": {
         "Label width": "Ширина подписи"
     },
+    "Log requests": {
+        "Log requests": "Логировать запросы"
+    },
     "Longer descriptions and project names are cut off with an ellipsis": {
         "Longer descriptions and project names are cut off with an ellipsis": "Длинные описания и названия проектов обрезаются многоточием"
     },
@@ -353,6 +356,9 @@
     "Tracking": {
         "Tracking": "Учёт времени"
     },
+    "Troubleshooting": {
+        "Troubleshooting": "Диагностика"
+    },
     "Very narrow": {
         "Very narrow": "Очень узкая"
     },
@@ -373,6 +379,9 @@
     },
     "Workspace": {
         "Workspace": "Рабочее пространство"
+    },
+    "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": {
+        "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": "Записывает каждый запрос к сервису, его статус и длительность в лог оболочки. API-ключ в лог не попадает."
     },
     "Yesterday": {
         "Yesterday": "Вчера"

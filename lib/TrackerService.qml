@@ -18,6 +18,9 @@ Item {
     // Disables periodic sync (tests).
     property bool pollingEnabled: true
 
+    // Prints every HTTP request to the shell log (settings, off by default).
+    readonly property bool requestLogging: !!(pluginData && pluginData.logRequests)
+
     readonly property int pollSeconds: Math.max(0, Number(pluginData && pluginData.pollInterval !== undefined ? pluginData.pollInterval : 60) || 0)
 
     // Latest StoreState; replaced on every change so bindings update.
@@ -117,6 +120,11 @@ Item {
             options.transport = transport;
         if (clock)
             options.now = clock;
+        // Checked per request, so the setting applies without reconnecting.
+        options.log = line => {
+            if (service.requestLogging)
+                console.info("[TimeTracker] " + line);
+        };
         // Back-off for "429 Too Many Requests" (V4 has no setTimeout).
         options.delay = ms => service._delay(ms);
         _store = Tracker.createStore(options);

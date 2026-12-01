@@ -579,6 +579,24 @@ PluginSettings {
         defaultValue: true
     }
 
+    // ── Troubleshooting ──────────────────────────────────────────────────────
+
+    StyledText {
+        width: parent.width
+        topPadding: Theme.spacingM
+        text: I18n.trFor("timeTracker", "Troubleshooting")
+        font.pixelSize: Theme.fontSizeLarge
+        font.weight: Font.Medium
+        color: Theme.surfaceText
+    }
+
+    ToggleSetting {
+        settingKey: "logRequests"
+        label: I18n.trFor("timeTracker", "Log requests")
+        description: I18n.trFor("timeTracker", "Writes every request to the service, its status and duration to the shell log. The API key is never logged.")
+        defaultValue: false
+    }
+
     StyledText {
         width: parent.width
         topPadding: Theme.spacingM

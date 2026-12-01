@@ -16,7 +16,7 @@ import { DEFAULT_CONFIG, liveTotal, type StoreOptions, type StoreState, TrackerS
 import { addDays } from "../core/time.ts";
 import type { EntryDraft } from "../core/types.ts";
 import { DEFAULT_PROVIDER_ID, findProvider, providers } from "../providers/registry.ts";
-import { createXhrTransport } from "./xhrTransport.ts";
+import { createXhrTransport, type RequestLog } from "./xhrTransport.ts";
 
 export {
     applyPatch,
@@ -103,13 +103,13 @@ export function deleteAccount(pluginData: PluginData, id: string): { accounts: A
 /**
  * Creates a store wired to the QML XMLHttpRequest. Requests go through withRetry: at most four
  * at once, and "429 Too Many Requests" is retried with back-off using `delay` (a QML Timer;
- * without it 429s are reported as errors).
+ * without it 429s are reported as errors). `log` receives a line per HTTP request, retries included.
  */
 export function createStore(
-    options: Omit<StoreOptions, "providers" | "transport"> & Partial<Pick<StoreOptions, "transport">> & { delay?: Delay }
+    options: Omit<StoreOptions, "providers" | "transport"> & Partial<Pick<StoreOptions, "transport">> & { delay?: Delay; log?: RequestLog }
 ): TrackerStore {
-    const { delay, transport, ...rest } = options;
-    return new TrackerStore({ ...rest, providers, transport: withRetry(transport ?? createXhrTransport(), { delay }) });
+    const { delay, log, transport, ...rest } = options;
+    return new TrackerStore({ ...rest, providers, transport: withRetry(transport ?? createXhrTransport(undefined, log), { delay }) });
 }
 
 /** Today's total including the running timer. */
