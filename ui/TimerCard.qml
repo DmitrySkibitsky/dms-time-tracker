@@ -34,6 +34,9 @@ Rectangle {
     property bool tagsOpen: false
     property bool editingStart: false
     property bool confirmDiscard: false
+    // The description last sent to the running entry: Enter and the blur it causes both
+    // finish editing, and the entry only changes once the request returns.
+    property var sentDescription: null
 
     function report(promise) {
         promise.then(result => card.message = result.ok ? "" : card.texts.error(result.code, result.error));
@@ -61,11 +64,22 @@ Rectangle {
     }
 
     function commitDescription() {
-        if (!form || descField.text === form.description)
+        if (!form || descField.text === form.description || descField.text === sentDescription)
             return;
-        apply({
+        if (!running) {
+            service.setDraft({
+                description: descField.text
+            });
+            return;
+        }
+        message = "";
+        sentDescription = descField.text;
+        report(service.updateRunning({
             description: descField.text
-        });
+        }).then(result => {
+            card.sentDescription = null;
+            return result;
+        }));
     }
 
     function syncDescription() {
@@ -121,9 +135,11 @@ Rectangle {
             placeholderText: card.requirements.description ? I18n.trFor("timeTracker", "What are you working on? (required)") : I18n.trFor("timeTracker", "What are you working on?")
             showClearButton: true
             onAccepted: {
-                if (card.running)
+                // While running, Enter saves the description and leaves the field.
+                if (card.running) {
                     card.commitDescription();
-                else
+                    descField.setFocus(false);
+                } else
                     card.startStop();
             }
             onEditingFinished: card.commitDescription()
