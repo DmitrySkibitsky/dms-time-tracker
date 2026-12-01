@@ -28,7 +28,8 @@ test("configFromPluginData migrates the single-account layout", () => {
         defaultTaskId: "",
         defaultBillable: false,
         historyDays: 14,
-        weekStart: 1
+        weekStart: 1,
+        catalogueTtlMs: 15 * 60_000
     });
     const legacy = configFromPluginData({
         provider: "clockify",
@@ -38,7 +39,8 @@ test("configFromPluginData migrates the single-account layout", () => {
         defaultProjectId: "p",
         defaultBillable: "true",
         historyDays: "30",
-        weekStart: 0
+        weekStart: 0,
+        catalogueCacheMinutes: "1440"
     });
     assert.equal(legacy.settings.apiKey, "secret");
     assert.equal(legacy.settings.baseUrl, "https://api.clockify.me/api/v1", "empty value falls back to default");
@@ -47,6 +49,7 @@ test("configFromPluginData migrates the single-account layout", () => {
     assert.equal(legacy.defaultBillable, true);
     assert.equal(legacy.historyDays, 30);
     assert.equal(legacy.weekStart, 0);
+    assert.equal(legacy.catalogueTtlMs, 24 * 3_600_000);
     assert.equal(configFromPluginData(null).providerId, "clockify");
 });
 

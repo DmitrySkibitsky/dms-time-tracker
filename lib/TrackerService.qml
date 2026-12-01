@@ -17,6 +17,9 @@ Item {
     property var clock: null
     // Disables periodic sync (tests).
     property bool pollingEnabled: true
+    // Optional {read(), write(value)} keeping projects, tags and tasks across restarts; set
+    // before the component completes. null keeps them in memory only.
+    property var catalogueStorage: null
 
     // Prints every HTTP request to the shell log (settings, off by default).
     readonly property bool requestLogging: !!(pluginData && pluginData.logRequests)
@@ -59,8 +62,12 @@ Item {
     }
 
     // Actions; each returns a Promise of {ok, code, error} and never rejects.
-    function reload() {
-        return _store.reload();
+    // force (default true) refetches projects and tags; false reuses them while they are fresh.
+    function reload(force) {
+        return _store.reload(force !== false);
+    }
+    function clearCache() {
+        return _store.clearCache();
     }
     function refresh() {
         return _store.refresh();
@@ -120,6 +127,8 @@ Item {
             options.transport = transport;
         if (clock)
             options.now = clock;
+        if (catalogueStorage)
+            options.catalogueStorage = catalogueStorage;
         // Checked per request, so the setting applies without reconnecting.
         options.log = line => {
             if (service.requestLogging)

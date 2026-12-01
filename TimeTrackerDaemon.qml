@@ -53,6 +53,15 @@ PluginComponent {
         id: service
 
         pluginData: root.pluginData
+        // DMS plugin state (~/.local/state/DankMaterialShell/plugins/<id>_state.json), not the
+        // settings file: it survives restarts and isn't synced like settings.
+        catalogueStorage: ({
+                read: () => root.pluginId && PluginService.loadPluginState ? PluginService.loadPluginState(root.pluginId, "catalogues", {}) : {},
+                write: value => {
+                    if (root.pluginId && PluginService.savePluginState)
+                        PluginService.savePluginState(root.pluginId, "catalogues", value);
+                }
+            })
 
         // Saved on the active account; the store picks the new value up through pluginData.
         onPreferenceChanged: (key, value) => {

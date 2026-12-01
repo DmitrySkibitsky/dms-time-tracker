@@ -86,6 +86,7 @@ Plugin data (stored by DMS in `~/.config/dms/plugin_settings.json` under `timeTr
 | `activeAccount` | id of the account in use |
 | `provider`, `<provider>.<field>`, `workspaceId`, … | pre-accounts layout; read as one account until `accounts` is first saved (`src/core/accounts.ts`) |
 | `pollInterval`, `historyDays`, `weekStart` | sync and history |
+| `catalogueCacheMinutes` | how long projects, tags and tasks are reused (default 15); they are stored in the DMS plugin state (`~/.local/state/DankMaterialShell/plugins/timeTracker_state.json`, key `catalogues`) and survive restarts |
 | `showDescription`, `showProject`, `showTodayWhenIdle`, `barLabelWidth` | bar display (`showTodayWhenIdle` also covers the Control Center tile) |
 | `showTotalsInPopout`, `timerShowProject`, `timerShowTags`, `timerShowBillable` | popout display |
 | `logRequests` | log every HTTP request (method, URL, status, duration) to the shell log; off by default |

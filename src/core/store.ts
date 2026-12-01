@@ -53,6 +53,8 @@ export interface StoreConfig {
     historyDays: number;
     /** 0 = Sunday, 1 = Monday. */
     weekStart: number;
+    /** How long catalogues are reused before they are fetched again. */
+    catalogueTtlMs: number;
 }
 
 export type Status = "unconfigured" | "loading" | "ready" | "error";
@@ -107,12 +109,25 @@ export interface StoreOptions {
     onChange?: (state: StoreState) => void;
     /** Called for failures the user should see (mutations, loads). */
     onError?: (message: string, code: ResultCode) => void;
+    /** Keeps catalogues across restarts (the host's plugin state); without it they live in memory. */
+    catalogueStorage?: CatalogueStorage;
+}
+
+/**
+ * Persistent home of the catalogues: one JSON-safe object, read and written whole. Entries are
+ * keyed by a hash of the account, so the file holds no credentials.
+ */
+export interface CatalogueStorage {
+    read(): unknown;
+    write(value: Record<string, unknown>): void;
 }
 
 const OK: ActionResult = { ok: true, code: "", error: "" };
 
-/** How long account catalogues (workspaces, projects, tags, tasks) are reused. */
+/** How long account catalogues (workspaces, projects, tags, tasks) are reused by default. */
 export const CATALOGUE_TTL_MS = 15 * 60_000;
+/** Stored catalogues older than this are dropped; younger ones still stand in while rate limited. */
+export const STORED_CATALOGUE_MAX_AGE_MS = 30 * 24 * 3_600_000;
 
 /** Account data that rarely changes, cached per account. */
 interface Catalogue {
@@ -146,8 +161,35 @@ export const DEFAULT_CONFIG: StoreConfig = {
     defaultTaskId: "",
     defaultBillable: false,
     historyDays: 14,
-    weekStart: 1
+    weekStart: 1,
+    catalogueTtlMs: CATALOGUE_TTL_MS
 };
+
+function isCatalogue(value: unknown): value is Catalogue {
+    if (!value || typeof value !== "object") return false;
+    const c = value as Partial<Catalogue>;
+    return (
+        typeof c.fetchedAt === "number" &&
+        !!c.user &&
+        typeof c.user.id === "string" &&
+        Array.isArray(c.workspaces) &&
+        typeof c.workspaceId === "string" &&
+        Array.isArray(c.projects) &&
+        Array.isArray(c.tags) &&
+        !!c.tasks &&
+        typeof c.tasks === "object"
+    );
+}
+
+/** FNV-1a: a short, stable storage key that doesn't reveal the credentials in cacheKey(). */
+function hashKey(text: string): string {
+    let hash = 0x811c9dc5;
+    for (let i = 0; i < text.length; i++) {
+        hash ^= text.charCodeAt(i);
+        hash = Math.imul(hash, 0x01000193) >>> 0;
+    }
+    return hash.toString(16).padStart(8, "0");
+}
 
 function sameSettings(a: ProviderSettings, b: ProviderSettings): boolean {
     const keys = new Set([...Object.keys(a), ...Object.keys(b)]);
@@ -223,6 +265,7 @@ export class TrackerStore {
         const prev = this.config;
         const config: StoreConfig = { ...prev, ...next, settings: { ...(next.settings ?? prev.settings) } };
         config.historyDays = Math.max(1, Math.min(90, Math.floor(config.historyDays) || DEFAULT_CONFIG.historyDays));
+        config.catalogueTtlMs = Math.max(0, Number(config.catalogueTtlMs) || 0);
         this.config = config;
 
         const accountChanged = config.accountId !== prev.accountId;
@@ -273,11 +316,12 @@ export class TrackerStore {
         this.entries = [];
     }
 
-    /** Full load: user, workspaces, catalogues, running timer and history. */
     /**
      * Loads the account: catalogues (user, workspaces, projects, tags) and the timeline (running
-     * timer, history). Catalogues are cached per account for CATALOGUE_TTL_MS, so switching back
-     * to an account costs two requests; `force` (Reconnect, error recovery) refetches them.
+     * timer, history). Catalogues are cached per account for `catalogueTtlMs`, in memory and in
+     * the catalogue storage, so switching back to an account or restarting costs two requests;
+     * `force` (Reconnect) refetches them. Over the rate limit a cached catalogue of any age (up to
+     * STORED_CATALOGUE_MAX_AGE_MS) is used instead of failing.
      */
     reload(force = true): Promise<ActionResult> {
         const gen = ++this.generation;
@@ -303,15 +347,29 @@ export class TrackerStore {
             this.emit();
             return Promise.resolve(failure("config", "The provider is not configured"));
         }
-        if (force) this.catalogues.delete(key);
-        const cached = this.catalogues.get(key);
-        const fresh = cached !== undefined && this.now() - cached.fetchedAt < CATALOGUE_TTL_MS;
+        const cached = this.catalogues.get(key) ?? this.storedCatalogue(key);
+        const age = cached ? this.now() - cached.fetchedAt : Number.POSITIVE_INFINITY;
+        const fresh = !force && age >= 0 && age < this.config.catalogueTtlMs;
         this.status = "loading";
         this.error = "";
         this.errorKind = "";
         this.emit();
         const stale = new Error("stale load");
-        return (fresh ? Promise.resolve(cached) : this.fetchCatalogue(provider))
+        const catalogue: Promise<Catalogue> =
+            fresh && cached
+                ? Promise.resolve(cached)
+                : this.fetchCatalogue(provider).then(
+                      fetched => {
+                          if (gen === this.generation) this.storeCatalogue(key, fetched);
+                          return fetched;
+                      },
+                      (e: unknown) => {
+                          // An outdated project list beats an error screen until the limit resets.
+                          if (cached && e instanceof TrackerError && e.kind === "rate-limit") return cached;
+                          throw e;
+                      }
+                  );
+        return catalogue
             .then(catalogue => {
                 if (gen !== this.generation) throw stale;
                 this.catalogues.set(key, catalogue);
@@ -346,6 +404,47 @@ export class TrackerStore {
             .map(k => `${k}=${this.config.settings[k] ?? ""}`)
             .join("&");
         return [this.config.accountId, this.config.providerId, settings, this.config.workspaceId].join("\u0000");
+    }
+
+    /** Forgets every cached catalogue, in memory and stored, and loads the account afresh. */
+    clearCache(): Promise<ActionResult> {
+        this.catalogues.clear();
+        this.writeStorage({});
+        return this.provider ? this.reload(true) : Promise.resolve(OK);
+    }
+
+    private readStorage(): Record<string, unknown> {
+        try {
+            const value = this.options.catalogueStorage?.read();
+            return value && typeof value === "object" ? (value as Record<string, unknown>) : {};
+        } catch {
+            return {};
+        }
+    }
+
+    private writeStorage(value: Record<string, unknown>): void {
+        try {
+            this.options.catalogueStorage?.write(value);
+        } catch {
+            // Storage is an optimisation; the in-memory cache still works.
+        }
+    }
+
+    private storedCatalogue(key: string): Catalogue | undefined {
+        const value = this.readStorage()[hashKey(key)];
+        return isCatalogue(value) ? value : undefined;
+    }
+
+    /** Saves a catalogue and drops stored ones too old to be of use. */
+    private storeCatalogue(key: string, catalogue: Catalogue): void {
+        if (!this.options.catalogueStorage) return;
+        const now = this.now();
+        const next: Record<string, unknown> = {};
+        for (const [k, value] of Object.entries(this.readStorage())) {
+            if (isCatalogue(value) && now - value.fetchedAt < STORED_CATALOGUE_MAX_AGE_MS) next[k] = value;
+        }
+        next[hashKey(key)] = catalogue;
+        this.writeStorage(next);
     }
 
     private fetchCatalogue(provider: TrackerProvider): Promise<Catalogue> {
@@ -401,7 +500,8 @@ export class TrackerStore {
         const provider = this.provider;
         if (!provider || this.status === "loading" || this.status === "unconfigured")
             return Promise.resolve(failure("not-ready", "Not connected"));
-        if (this.status === "error") return this.reload();
+        // Error recovery reuses cached catalogues, so a poll doesn't refetch them every time.
+        if (this.status === "error") return this.reload(false);
         if (this.refreshing || this.pending > 0) return Promise.resolve(OK);
         const gen = this.generation;
         this.refreshing = true;
@@ -457,8 +557,12 @@ export class TrackerStore {
                 if (gen !== this.generation) return [];
                 const sorted = [...tasks].sort((a, b) => a.name.localeCompare(b.name));
                 this.tasks = { ...this.tasks, [projectId]: sorted };
-                const catalogue = this.catalogues.get(this.cacheKey());
-                if (catalogue) catalogue.tasks = this.tasks;
+                const key = this.cacheKey();
+                const catalogue = this.catalogues.get(key);
+                if (catalogue) {
+                    catalogue.tasks = this.tasks;
+                    this.storeCatalogue(key, catalogue);
+                }
                 this.emit();
                 return sorted;
             },
