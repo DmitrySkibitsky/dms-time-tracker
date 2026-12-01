@@ -1,0 +1,413 @@
+{
+    "(no description)": {
+        "(no description)": "(설명 없음)"
+    },
+    "1 day": {
+        "1 day": "1일"
+    },
+    "1 hour": {
+        "1 hour": "1시간"
+    },
+    "1 minute": {
+        "1 minute": "1분"
+    },
+    "1 week": {
+        "1 week": "1주"
+    },
+    "14 days": {
+        "14 days": "14일"
+    },
+    "15 minutes": {
+        "15 minutes": "15분"
+    },
+    "2 minutes": {
+        "2 minutes": "2분"
+    },
+    "30 days": {
+        "30 days": "30일"
+    },
+    "30 seconds": {
+        "30 seconds": "30초"
+    },
+    "5 minutes": {
+        "5 minutes": "5분"
+    },
+    "7 days": {
+        "7 days": "7일"
+    },
+    "Account name": {
+        "Account name": "계정 이름"
+    },
+    "Account: %1": {
+        "Account: %1": "계정: %1"
+    },
+    "Accounts": {
+        "Accounts": "계정"
+    },
+    "Active account": {
+        "Active account": "활성 계정"
+    },
+    "Add account": {
+        "Add account": "계정 추가"
+    },
+    "Add time entry": {
+        "Add time entry": "시간 기록 추가"
+    },
+    "Also switchable from the popout header": {
+        "Also switchable from the popout header": "팝업 창 헤더에서도 전환할 수 있습니다"
+    },
+    "API key": {
+        "API key": "API 키"
+    },
+    "API URL": {
+        "API URL": "API URL"
+    },
+    "Authentication failed: check the API key": {
+        "Authentication failed: check the API key": "인증 실패: API 키를 확인하세요"
+    },
+    "Bar": {
+        "Bar": "바"
+    },
+    "Billable": {
+        "Billable": "청구 가능"
+    },
+    "Billable button": {
+        "Billable button": "청구 가능 버튼"
+    },
+    "Billable by default": {
+        "Billable by default": "기본적으로 청구 가능"
+    },
+    "Cancel": {
+        "Cancel": "취소"
+    },
+    "Change only for regional or self-hosted Clockify instances.": {
+        "Change only for regional or self-hosted Clockify instances.": "지역별 또는 자체 호스팅 Clockify 인스턴스를 사용할 때만 변경하세요."
+    },
+    "Clear cache": {
+        "Clear cache": "캐시 지우기"
+    },
+    "Click again to delete": {
+        "Click again to delete": "삭제하려면 다시 클릭하세요"
+    },
+    "Click again to delete this account": {
+        "Click again to delete this account": "이 계정을 삭제하려면 다시 클릭하세요"
+    },
+    "Click again to discard the timer": {
+        "Click again to discard the timer": "타이머를 취소하려면 다시 클릭하세요"
+    },
+    "Connect first to choose a workspace and a default project.": {
+        "Connect first to choose a workspace and a default project.": "워크스페이스와 기본 프로젝트를 선택하려면 먼저 연결하세요."
+    },
+    "Connect your time tracking account in the plugin settings.": {
+        "Connect your time tracking account in the plugin settings.": "플러그인 설정에서 시간 추적 계정을 연결하세요."
+    },
+    "Connected as %1": {
+        "Connected as %1": "%1(으)로 연결됨"
+    },
+    "Connecting…": {
+        "Connecting…": "연결 중…"
+    },
+    "Continue": {
+        "Continue": "계속"
+    },
+    "Date": {
+        "Date": "날짜"
+    },
+    "Days of entries shown in the popout": {
+        "Days of entries shown in the popout": "팝업 창에 표시할 기록 기간(일)"
+    },
+    "Default project": {
+        "Default project": "기본 프로젝트"
+    },
+    "Default task": {
+        "Default task": "기본 작업"
+    },
+    "Delete": {
+        "Delete": "삭제"
+    },
+    "Delete account": {
+        "Delete account": "계정 삭제"
+    },
+    "Description": {
+        "Description": "설명"
+    },
+    "Discard timer": {
+        "Discard timer": "타이머 취소"
+    },
+    "Duplicate": {
+        "Duplicate": "복제"
+    },
+    "Duration": {
+        "Duration": "소요 시간"
+    },
+    "e.g. Work": {
+        "e.g. Work": "예: 업무"
+    },
+    "Edit": {
+        "Edit": "편집"
+    },
+    "Edit time entry": {
+        "Edit time entry": "시간 기록 편집"
+    },
+    "Enable the plugin to connect.": {
+        "Enable the plugin to connect.": "연결하려면 플러그인을 활성화하세요."
+    },
+    "End": {
+        "End": "종료"
+    },
+    "Enter a valid end time": {
+        "Enter a valid end time": "올바른 종료 시간을 입력하세요"
+    },
+    "Enter a valid start time": {
+        "Enter a valid start time": "올바른 시작 시간을 입력하세요"
+    },
+    "Enter an end time": {
+        "Enter an end time": "종료 시간을 입력하세요"
+    },
+    "Enter the date as YYYY-MM-DD": {
+        "Enter the date as YYYY-MM-DD": "날짜를 YYYY-MM-DD 형식으로 입력하세요"
+    },
+    "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": {
+        "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": "이 계정의 프로젝트, 태그, 작업을 다시 불러옵니다(예: 프로젝트를 추가한 후)."
+    },
+    "Fill in the required fields to connect.": {
+        "Fill in the required fields to connect.": "연결하려면 필수 항목을 입력하세요."
+    },
+    "Generate it in Clockify → Profile settings → API → Generate.": {
+        "Generate it in Clockify → Profile settings → API → Generate.": "Clockify → Profile settings → API → Generate에서 생성하세요."
+    },
+    "Hidden fields still use their defaults: the default project and the billable setting above.": {
+        "Hidden fields still use their defaults: the default project and the billable setting above.": "숨긴 항목에도 기본값이 적용됩니다: 위의 기본 프로젝트와 청구 가능 설정."
+    },
+    "History": {
+        "History": "내역"
+    },
+    "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
+        "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "이 계정의 프로젝트, 태그, 작업을 셸을 다시 시작한 후에도 재사용하는 기간입니다. 기간이 길수록 Clockify Free처럼 API 한도가 낮은 요금제에서 요청 수를 줄일 수 있습니다."
+    },
+    "How often to pick up changes made in other apps": {
+        "How often to pick up changes made in other apps": "다른 앱에서 변경한 내용을 가져오는 주기"
+    },
+    "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": {
+        "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": "타이머가 실행 중이 아닐 때 바와 Control Center 타일에 표시됩니다. 스크린샷과 화면 녹화에 나타나지 않게 하려면 끄세요."
+    },
+    "In the popout header": {
+        "In the popout header": "팝업 창 헤더에 표시"
+    },
+    "Keep projects and tags": {
+        "Keep projects and tags": "프로젝트 및 태그 보관"
+    },
+    "Label width": {
+        "Label width": "레이블 너비"
+    },
+    "Log requests": {
+        "Log requests": "요청 로깅"
+    },
+    "Longer descriptions and project names are cut off with an ellipsis": {
+        "Longer descriptions and project names are cut off with an ellipsis": "긴 설명과 프로젝트 이름은 말줄임표로 잘립니다"
+    },
+    "Medium": {
+        "Medium": "보통"
+    },
+    "Monday": {
+        "Monday": "월요일"
+    },
+    "Narrow": {
+        "Narrow": "좁게"
+    },
+    "New timers and entries start as billable. Also remembered when you switch it on the timer.": {
+        "New timers and entries start as billable. Also remembered when you switch it on the timer.": "새 타이머와 기록이 청구 가능으로 시작됩니다. 타이머에서 전환할 때도 기억됩니다."
+    },
+    "No matching tags": {
+        "No matching tags": "일치하는 태그 없음"
+    },
+    "No project": {
+        "No project": "프로젝트 없음"
+    },
+    "No task": {
+        "No task": "작업 없음"
+    },
+    "No time entries yet": {
+        "No time entries yet": "아직 시간 기록이 없습니다"
+    },
+    "No timer is running": {
+        "No timer is running": "실행 중인 타이머가 없습니다"
+    },
+    "Non-billable": {
+        "Non-billable": "청구 불가"
+    },
+    "Not connected to the time tracking service": {
+        "Not connected to the time tracking service": "시간 추적 서비스에 연결되지 않음"
+    },
+    "Not tracking": {
+        "Not tracking": "추적 안 함"
+    },
+    "Not tracking · today %1": {
+        "Not tracking · today %1": "추적 안 함 · 오늘 %1"
+    },
+    "Off": {
+        "Off": "끔"
+    },
+    "Open settings": {
+        "Open settings": "설정 열기"
+    },
+    "Popout": {
+        "Popout": "팝업 창"
+    },
+    "Preselected for new timers and quick starts (right click on the bar, IPC)": {
+        "Preselected for new timers and quick starts (right click on the bar, IPC)": "새 타이머와 빠른 시작(바 우클릭, IPC)에 미리 선택됩니다"
+    },
+    "Project": {
+        "Project": "프로젝트"
+    },
+    "Project field": {
+        "Project field": "프로젝트 항목"
+    },
+    "Reconnect": {
+        "Reconnect": "다시 연결"
+    },
+    "Retry": {
+        "Retry": "다시 시도"
+    },
+    "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": {
+        "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": "바 위젯을 우클릭하면 타이머가 시작되거나 중지됩니다. 명령: dms ipc call timetracker toggle | start <description> | stop | continueLast | status"
+    },
+    "Save": {
+        "Save": "저장"
+    },
+    "Search tags": {
+        "Search tags": "태그 검색"
+    },
+    "Select a project": {
+        "Select a project": "프로젝트 선택"
+    },
+    "Select tags": {
+        "Select tags": "태그 선택"
+    },
+    "Service": {
+        "Service": "서비스"
+    },
+    "Settings": {
+        "Settings": "설정"
+    },
+    "Show description": {
+        "Show description": "설명 표시"
+    },
+    "Show project": {
+        "Show project": "프로젝트 표시"
+    },
+    "Show today's and this week's totals": {
+        "Show today's and this week's totals": "오늘 및 이번 주 합계 표시"
+    },
+    "Show today's total": {
+        "Show today's total": "오늘 합계 표시"
+    },
+    "Show what you're working on next to the running time": {
+        "Show what you're working on next to the running time": "진행 중인 시간 옆에 작업 중인 내용을 표시합니다"
+    },
+    "Something went wrong": {
+        "Something went wrong": "문제가 발생했습니다"
+    },
+    "Start": {
+        "Start": "시작"
+    },
+    "Started at %1": {
+        "Started at %1": "%1에 시작됨"
+    },
+    "Stop": {
+        "Stop": "중지"
+    },
+    "Sunday": {
+        "Sunday": "일요일"
+    },
+    "Sync interval": {
+        "Sync interval": "동기화 간격"
+    },
+    "Sync now": {
+        "Sync now": "지금 동기화"
+    },
+    "Tags": {
+        "Tags": "태그"
+    },
+    "Tags field": {
+        "Tags field": "태그 항목"
+    },
+    "Task": {
+        "Task": "작업"
+    },
+    "The end must be after the start": {
+        "The end must be after the start": "종료 시간은 시작 시간 이후여야 합니다"
+    },
+    "The entry no longer exists": {
+        "The entry no longer exists": "기록이 더 이상 존재하지 않습니다"
+    },
+    "The service is unreachable": {
+        "The service is unreachable": "서비스에 연결할 수 없습니다"
+    },
+    "The start time can't be in the future": {
+        "The start time can't be in the future": "시작 시간은 미래일 수 없습니다"
+    },
+    "The Time Tracker background service isn't running. Re-enable the plugin.": {
+        "The Time Tracker background service isn't running. Re-enable the plugin.": "Time Tracker 백그라운드 서비스가 실행되고 있지 않습니다. 플러그인을 다시 활성화하세요."
+    },
+    "This workspace requires a description": {
+        "This workspace requires a description": "이 워크스페이스에는 설명이 필요합니다"
+    },
+    "This workspace requires a project": {
+        "This workspace requires a project": "이 워크스페이스에는 프로젝트가 필요합니다"
+    },
+    "This workspace requires a task": {
+        "This workspace requires a task": "이 워크스페이스에는 작업이 필요합니다"
+    },
+    "This workspace requires at least one tag": {
+        "This workspace requires at least one tag": "이 워크스페이스에는 태그가 하나 이상 필요합니다"
+    },
+    "Time Tracker": {
+        "Time Tracker": "Time Tracker"
+    },
+    "Time tracking service to connect to": {
+        "Time tracking service to connect to": "연결할 시간 추적 서비스"
+    },
+    "Today": {
+        "Today": "오늘"
+    },
+    "Today %1 · This week %2": {
+        "Today %1 · This week %2": "오늘 %1 · 이번 주 %2"
+    },
+    "Too many requests, try again later": {
+        "Too many requests, try again later": "요청이 너무 많습니다. 나중에 다시 시도하세요"
+    },
+    "Tracking": {
+        "Tracking": "추적"
+    },
+    "Troubleshooting": {
+        "Troubleshooting": "문제 해결"
+    },
+    "Very narrow": {
+        "Very narrow": "매우 좁게"
+    },
+    "Week starts on": {
+        "Week starts on": "주 시작 요일"
+    },
+    "What are you working on?": {
+        "What are you working on?": "무슨 작업을 하고 있나요?"
+    },
+    "What are you working on? (required)": {
+        "What are you working on? (required)": "무슨 작업을 하고 있나요? (필수)"
+    },
+    "Where entries are tracked": {
+        "Where entries are tracked": "기록이 저장되는 곳"
+    },
+    "Wide": {
+        "Wide": "넓게"
+    },
+    "Workspace": {
+        "Workspace": "워크스페이스"
+    },
+    "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": {
+        "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": "서비스에 보내는 모든 요청과 상태, 소요 시간을 셸 로그에 기록합니다. API 키는 기록되지 않습니다."
+    },
+    "Yesterday": {
+        "Yesterday": "어제"
+    }
+}

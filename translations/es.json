@@ -1,0 +1,413 @@
+{
+    "(no description)": {
+        "(no description)": "(sin descripción)"
+    },
+    "1 day": {
+        "1 day": "1 día"
+    },
+    "1 hour": {
+        "1 hour": "1 hora"
+    },
+    "1 minute": {
+        "1 minute": "1 minuto"
+    },
+    "1 week": {
+        "1 week": "1 semana"
+    },
+    "14 days": {
+        "14 days": "14 días"
+    },
+    "15 minutes": {
+        "15 minutes": "15 minutos"
+    },
+    "2 minutes": {
+        "2 minutes": "2 minutos"
+    },
+    "30 days": {
+        "30 days": "30 días"
+    },
+    "30 seconds": {
+        "30 seconds": "30 segundos"
+    },
+    "5 minutes": {
+        "5 minutes": "5 minutos"
+    },
+    "7 days": {
+        "7 days": "7 días"
+    },
+    "Account name": {
+        "Account name": "Nombre de la cuenta"
+    },
+    "Account: %1": {
+        "Account: %1": "Cuenta: %1"
+    },
+    "Accounts": {
+        "Accounts": "Cuentas"
+    },
+    "Active account": {
+        "Active account": "Cuenta activa"
+    },
+    "Add account": {
+        "Add account": "Añadir cuenta"
+    },
+    "Add time entry": {
+        "Add time entry": "Añadir entrada de tiempo"
+    },
+    "Also switchable from the popout header": {
+        "Also switchable from the popout header": "También se puede cambiar desde la cabecera del panel emergente"
+    },
+    "API key": {
+        "API key": "Clave de API"
+    },
+    "API URL": {
+        "API URL": "URL de la API"
+    },
+    "Authentication failed: check the API key": {
+        "Authentication failed: check the API key": "Error de autenticación: comprueba la clave de API"
+    },
+    "Bar": {
+        "Bar": "Barra"
+    },
+    "Billable": {
+        "Billable": "Facturable"
+    },
+    "Billable button": {
+        "Billable button": "Botón «Facturable»"
+    },
+    "Billable by default": {
+        "Billable by default": "Facturable por defecto"
+    },
+    "Cancel": {
+        "Cancel": "Cancelar"
+    },
+    "Change only for regional or self-hosted Clockify instances.": {
+        "Change only for regional or self-hosted Clockify instances.": "Cámbiala solo para instancias regionales o autoalojadas de Clockify."
+    },
+    "Clear cache": {
+        "Clear cache": "Vaciar caché"
+    },
+    "Click again to delete": {
+        "Click again to delete": "Haz clic de nuevo para eliminar"
+    },
+    "Click again to delete this account": {
+        "Click again to delete this account": "Haz clic de nuevo para eliminar esta cuenta"
+    },
+    "Click again to discard the timer": {
+        "Click again to discard the timer": "Haz clic de nuevo para descartar el temporizador"
+    },
+    "Connect first to choose a workspace and a default project.": {
+        "Connect first to choose a workspace and a default project.": "Conéctate primero para elegir un espacio de trabajo y un proyecto predeterminado."
+    },
+    "Connect your time tracking account in the plugin settings.": {
+        "Connect your time tracking account in the plugin settings.": "Conecta tu cuenta de seguimiento de tiempo en los ajustes del plugin."
+    },
+    "Connected as %1": {
+        "Connected as %1": "Conectado como %1"
+    },
+    "Connecting…": {
+        "Connecting…": "Conectando…"
+    },
+    "Continue": {
+        "Continue": "Continuar"
+    },
+    "Date": {
+        "Date": "Fecha"
+    },
+    "Days of entries shown in the popout": {
+        "Days of entries shown in the popout": "Días de entradas mostrados en el panel emergente"
+    },
+    "Default project": {
+        "Default project": "Proyecto predeterminado"
+    },
+    "Default task": {
+        "Default task": "Tarea predeterminada"
+    },
+    "Delete": {
+        "Delete": "Eliminar"
+    },
+    "Delete account": {
+        "Delete account": "Eliminar cuenta"
+    },
+    "Description": {
+        "Description": "Descripción"
+    },
+    "Discard timer": {
+        "Discard timer": "Descartar temporizador"
+    },
+    "Duplicate": {
+        "Duplicate": "Duplicar"
+    },
+    "Duration": {
+        "Duration": "Duración"
+    },
+    "e.g. Work": {
+        "e.g. Work": "p. ej., Trabajo"
+    },
+    "Edit": {
+        "Edit": "Editar"
+    },
+    "Edit time entry": {
+        "Edit time entry": "Editar entrada de tiempo"
+    },
+    "Enable the plugin to connect.": {
+        "Enable the plugin to connect.": "Activa el plugin para conectarte."
+    },
+    "End": {
+        "End": "Fin"
+    },
+    "Enter a valid end time": {
+        "Enter a valid end time": "Introduce una hora de fin válida"
+    },
+    "Enter a valid start time": {
+        "Enter a valid start time": "Introduce una hora de inicio válida"
+    },
+    "Enter an end time": {
+        "Enter an end time": "Introduce una hora de fin"
+    },
+    "Enter the date as YYYY-MM-DD": {
+        "Enter the date as YYYY-MM-DD": "Introduce la fecha en formato AAAA-MM-DD"
+    },
+    "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": {
+        "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": "Vuelve a obtener los proyectos, etiquetas y tareas de esta cuenta, p. ej., tras añadir un proyecto."
+    },
+    "Fill in the required fields to connect.": {
+        "Fill in the required fields to connect.": "Rellena los campos obligatorios para conectarte."
+    },
+    "Generate it in Clockify → Profile settings → API → Generate.": {
+        "Generate it in Clockify → Profile settings → API → Generate.": "Genérala en Clockify → Profile settings → API → Generate."
+    },
+    "Hidden fields still use their defaults: the default project and the billable setting above.": {
+        "Hidden fields still use their defaults: the default project and the billable setting above.": "Los campos ocultos siguen usando sus valores predeterminados: el proyecto predeterminado y el ajuste «Facturable» de arriba."
+    },
+    "History": {
+        "History": "Historial"
+    },
+    "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
+        "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "Cuánto tiempo se reutilizan los proyectos, etiquetas y tareas de esta cuenta, también entre reinicios del shell. Un tiempo mayor ahorra solicitudes en planes con un límite de API bajo, p. ej., Clockify Free."
+    },
+    "How often to pick up changes made in other apps": {
+        "How often to pick up changes made in other apps": "Con qué frecuencia se recogen los cambios hechos en otras aplicaciones"
+    },
+    "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": {
+        "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": "En la barra mientras no hay ningún temporizador en marcha y en el mosaico del Control Center. Desactívalo para que no aparezca en capturas de pantalla ni grabaciones."
+    },
+    "In the popout header": {
+        "In the popout header": "En la cabecera del panel emergente"
+    },
+    "Keep projects and tags": {
+        "Keep projects and tags": "Conservar proyectos y etiquetas"
+    },
+    "Label width": {
+        "Label width": "Ancho de la etiqueta"
+    },
+    "Log requests": {
+        "Log requests": "Registrar solicitudes"
+    },
+    "Longer descriptions and project names are cut off with an ellipsis": {
+        "Longer descriptions and project names are cut off with an ellipsis": "Las descripciones y nombres de proyecto más largos se recortan con puntos suspensivos"
+    },
+    "Medium": {
+        "Medium": "Medio"
+    },
+    "Monday": {
+        "Monday": "Lunes"
+    },
+    "Narrow": {
+        "Narrow": "Estrecho"
+    },
+    "New timers and entries start as billable. Also remembered when you switch it on the timer.": {
+        "New timers and entries start as billable. Also remembered when you switch it on the timer.": "Los nuevos temporizadores y entradas se crean como facturables. También se recuerda cuando lo cambias en el temporizador."
+    },
+    "No matching tags": {
+        "No matching tags": "No hay etiquetas coincidentes"
+    },
+    "No project": {
+        "No project": "Sin proyecto"
+    },
+    "No task": {
+        "No task": "Sin tarea"
+    },
+    "No time entries yet": {
+        "No time entries yet": "Aún no hay entradas de tiempo"
+    },
+    "No timer is running": {
+        "No timer is running": "No hay ningún temporizador en marcha"
+    },
+    "Non-billable": {
+        "Non-billable": "No facturable"
+    },
+    "Not connected to the time tracking service": {
+        "Not connected to the time tracking service": "Sin conexión con el servicio de seguimiento de tiempo"
+    },
+    "Not tracking": {
+        "Not tracking": "Sin seguimiento"
+    },
+    "Not tracking · today %1": {
+        "Not tracking · today %1": "Sin seguimiento · hoy %1"
+    },
+    "Off": {
+        "Off": "Desactivado"
+    },
+    "Open settings": {
+        "Open settings": "Abrir ajustes"
+    },
+    "Popout": {
+        "Popout": "Panel emergente"
+    },
+    "Preselected for new timers and quick starts (right click on the bar, IPC)": {
+        "Preselected for new timers and quick starts (right click on the bar, IPC)": "Preseleccionado para nuevos temporizadores e inicios rápidos (clic derecho en la barra, IPC)"
+    },
+    "Project": {
+        "Project": "Proyecto"
+    },
+    "Project field": {
+        "Project field": "Campo de proyecto"
+    },
+    "Reconnect": {
+        "Reconnect": "Reconectar"
+    },
+    "Retry": {
+        "Retry": "Reintentar"
+    },
+    "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": {
+        "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": "Haz clic derecho en el widget de la barra para iniciar o detener el temporizador. Comandos: dms ipc call timetracker toggle | start <description> | stop | continueLast | status"
+    },
+    "Save": {
+        "Save": "Guardar"
+    },
+    "Search tags": {
+        "Search tags": "Buscar etiquetas"
+    },
+    "Select a project": {
+        "Select a project": "Seleccionar un proyecto"
+    },
+    "Select tags": {
+        "Select tags": "Seleccionar etiquetas"
+    },
+    "Service": {
+        "Service": "Servicio"
+    },
+    "Settings": {
+        "Settings": "Ajustes"
+    },
+    "Show description": {
+        "Show description": "Mostrar descripción"
+    },
+    "Show project": {
+        "Show project": "Mostrar proyecto"
+    },
+    "Show today's and this week's totals": {
+        "Show today's and this week's totals": "Mostrar los totales de hoy y de esta semana"
+    },
+    "Show today's total": {
+        "Show today's total": "Mostrar el total de hoy"
+    },
+    "Show what you're working on next to the running time": {
+        "Show what you're working on next to the running time": "Mostrar en qué estás trabajando junto al tiempo en curso"
+    },
+    "Something went wrong": {
+        "Something went wrong": "Algo salió mal"
+    },
+    "Start": {
+        "Start": "Iniciar"
+    },
+    "Started at %1": {
+        "Started at %1": "Iniciado a las %1"
+    },
+    "Stop": {
+        "Stop": "Detener"
+    },
+    "Sunday": {
+        "Sunday": "Domingo"
+    },
+    "Sync interval": {
+        "Sync interval": "Intervalo de sincronización"
+    },
+    "Sync now": {
+        "Sync now": "Sincronizar ahora"
+    },
+    "Tags": {
+        "Tags": "Etiquetas"
+    },
+    "Tags field": {
+        "Tags field": "Campo de etiquetas"
+    },
+    "Task": {
+        "Task": "Tarea"
+    },
+    "The end must be after the start": {
+        "The end must be after the start": "El fin debe ser posterior al inicio"
+    },
+    "The entry no longer exists": {
+        "The entry no longer exists": "La entrada ya no existe"
+    },
+    "The service is unreachable": {
+        "The service is unreachable": "No se puede acceder al servicio"
+    },
+    "The start time can't be in the future": {
+        "The start time can't be in the future": "La hora de inicio no puede estar en el futuro"
+    },
+    "The Time Tracker background service isn't running. Re-enable the plugin.": {
+        "The Time Tracker background service isn't running. Re-enable the plugin.": "El servicio en segundo plano de Time Tracker no se está ejecutando. Vuelve a activar el plugin."
+    },
+    "This workspace requires a description": {
+        "This workspace requires a description": "Este espacio de trabajo requiere una descripción"
+    },
+    "This workspace requires a project": {
+        "This workspace requires a project": "Este espacio de trabajo requiere un proyecto"
+    },
+    "This workspace requires a task": {
+        "This workspace requires a task": "Este espacio de trabajo requiere una tarea"
+    },
+    "This workspace requires at least one tag": {
+        "This workspace requires at least one tag": "Este espacio de trabajo requiere al menos una etiqueta"
+    },
+    "Time Tracker": {
+        "Time Tracker": "Time Tracker"
+    },
+    "Time tracking service to connect to": {
+        "Time tracking service to connect to": "Servicio de seguimiento de tiempo al que conectarse"
+    },
+    "Today": {
+        "Today": "Hoy"
+    },
+    "Today %1 · This week %2": {
+        "Today %1 · This week %2": "Hoy %1 · Esta semana %2"
+    },
+    "Too many requests, try again later": {
+        "Too many requests, try again later": "Demasiadas solicitudes, inténtalo más tarde"
+    },
+    "Tracking": {
+        "Tracking": "Seguimiento"
+    },
+    "Troubleshooting": {
+        "Troubleshooting": "Solución de problemas"
+    },
+    "Very narrow": {
+        "Very narrow": "Muy estrecho"
+    },
+    "Week starts on": {
+        "Week starts on": "Primer día de la semana"
+    },
+    "What are you working on?": {
+        "What are you working on?": "¿En qué estás trabajando?"
+    },
+    "What are you working on? (required)": {
+        "What are you working on? (required)": "¿En qué estás trabajando? (obligatorio)"
+    },
+    "Where entries are tracked": {
+        "Where entries are tracked": "Dónde se registran las entradas"
+    },
+    "Wide": {
+        "Wide": "Ancho"
+    },
+    "Workspace": {
+        "Workspace": "Espacio de trabajo"
+    },
+    "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": {
+        "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": "Escribe cada solicitud al servicio, su estado y su duración en el registro del shell. La clave de API nunca se registra."
+    },
+    "Yesterday": {
+        "Yesterday": "Ayer"
+    }
+}

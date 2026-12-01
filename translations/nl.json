@@ -1,0 +1,413 @@
+{
+    "(no description)": {
+        "(no description)": "(geen beschrijving)"
+    },
+    "1 day": {
+        "1 day": "1 dag"
+    },
+    "1 hour": {
+        "1 hour": "1 uur"
+    },
+    "1 minute": {
+        "1 minute": "1 minuut"
+    },
+    "1 week": {
+        "1 week": "1 week"
+    },
+    "14 days": {
+        "14 days": "14 dagen"
+    },
+    "15 minutes": {
+        "15 minutes": "15 minuten"
+    },
+    "2 minutes": {
+        "2 minutes": "2 minuten"
+    },
+    "30 days": {
+        "30 days": "30 dagen"
+    },
+    "30 seconds": {
+        "30 seconds": "30 seconden"
+    },
+    "5 minutes": {
+        "5 minutes": "5 minuten"
+    },
+    "7 days": {
+        "7 days": "7 dagen"
+    },
+    "Account name": {
+        "Account name": "Accountnaam"
+    },
+    "Account: %1": {
+        "Account: %1": "Account: %1"
+    },
+    "Accounts": {
+        "Accounts": "Accounts"
+    },
+    "Active account": {
+        "Active account": "Actief account"
+    },
+    "Add account": {
+        "Add account": "Account toevoegen"
+    },
+    "Add time entry": {
+        "Add time entry": "Tijdregistratie toevoegen"
+    },
+    "Also switchable from the popout header": {
+        "Also switchable from the popout header": "Ook te wisselen vanuit de kop van het pop-upvenster"
+    },
+    "API key": {
+        "API key": "API-sleutel"
+    },
+    "API URL": {
+        "API URL": "API-URL"
+    },
+    "Authentication failed: check the API key": {
+        "Authentication failed: check the API key": "Authenticatie mislukt: controleer de API-sleutel"
+    },
+    "Bar": {
+        "Bar": "Balk"
+    },
+    "Billable": {
+        "Billable": "Declarabel"
+    },
+    "Billable button": {
+        "Billable button": "Knop Declarabel"
+    },
+    "Billable by default": {
+        "Billable by default": "Standaard declarabel"
+    },
+    "Cancel": {
+        "Cancel": "Annuleren"
+    },
+    "Change only for regional or self-hosted Clockify instances.": {
+        "Change only for regional or self-hosted Clockify instances.": "Alleen wijzigen voor regionale of zelf gehoste Clockify-instanties."
+    },
+    "Clear cache": {
+        "Clear cache": "Cache wissen"
+    },
+    "Click again to delete": {
+        "Click again to delete": "Klik nogmaals om te verwijderen"
+    },
+    "Click again to delete this account": {
+        "Click again to delete this account": "Klik nogmaals om dit account te verwijderen"
+    },
+    "Click again to discard the timer": {
+        "Click again to discard the timer": "Klik nogmaals om de timer te verwerpen"
+    },
+    "Connect first to choose a workspace and a default project.": {
+        "Connect first to choose a workspace and a default project.": "Maak eerst verbinding om een werkruimte en een standaardproject te kiezen."
+    },
+    "Connect your time tracking account in the plugin settings.": {
+        "Connect your time tracking account in the plugin settings.": "Koppel je tijdregistratie-account in de plug-ininstellingen."
+    },
+    "Connected as %1": {
+        "Connected as %1": "Verbonden als %1"
+    },
+    "Connecting…": {
+        "Connecting…": "Verbinden…"
+    },
+    "Continue": {
+        "Continue": "Doorgaan"
+    },
+    "Date": {
+        "Date": "Datum"
+    },
+    "Days of entries shown in the popout": {
+        "Days of entries shown in the popout": "Aantal dagen aan registraties in het pop-upvenster"
+    },
+    "Default project": {
+        "Default project": "Standaardproject"
+    },
+    "Default task": {
+        "Default task": "Standaardtaak"
+    },
+    "Delete": {
+        "Delete": "Verwijderen"
+    },
+    "Delete account": {
+        "Delete account": "Account verwijderen"
+    },
+    "Description": {
+        "Description": "Beschrijving"
+    },
+    "Discard timer": {
+        "Discard timer": "Timer verwerpen"
+    },
+    "Duplicate": {
+        "Duplicate": "Dupliceren"
+    },
+    "Duration": {
+        "Duration": "Duur"
+    },
+    "e.g. Work": {
+        "e.g. Work": "bijv. Werk"
+    },
+    "Edit": {
+        "Edit": "Bewerken"
+    },
+    "Edit time entry": {
+        "Edit time entry": "Tijdregistratie bewerken"
+    },
+    "Enable the plugin to connect.": {
+        "Enable the plugin to connect.": "Schakel de plug-in in om verbinding te maken."
+    },
+    "End": {
+        "End": "Einde"
+    },
+    "Enter a valid end time": {
+        "Enter a valid end time": "Voer een geldige eindtijd in"
+    },
+    "Enter a valid start time": {
+        "Enter a valid start time": "Voer een geldige starttijd in"
+    },
+    "Enter an end time": {
+        "Enter an end time": "Voer een eindtijd in"
+    },
+    "Enter the date as YYYY-MM-DD": {
+        "Enter the date as YYYY-MM-DD": "Voer de datum in als JJJJ-MM-DD"
+    },
+    "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": {
+        "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": "Haal de projecten, tags en taken van dit account opnieuw op, bijv. na het toevoegen van een project."
+    },
+    "Fill in the required fields to connect.": {
+        "Fill in the required fields to connect.": "Vul de verplichte velden in om verbinding te maken."
+    },
+    "Generate it in Clockify → Profile settings → API → Generate.": {
+        "Generate it in Clockify → Profile settings → API → Generate.": "Genereer hem in Clockify → Profile settings → API → Generate."
+    },
+    "Hidden fields still use their defaults: the default project and the billable setting above.": {
+        "Hidden fields still use their defaults: the default project and the billable setting above.": "Verborgen velden gebruiken nog steeds hun standaardwaarden: het standaardproject en de instelling Declarabel hierboven."
+    },
+    "History": {
+        "History": "Geschiedenis"
+    },
+    "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
+        "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "Hoe lang de projecten, tags en taken van dit account worden hergebruikt, ook na een herstart van de shell. Een langere tijd bespaart verzoeken bij abonnementen met een lage API-limiet, zoals Clockify Free."
+    },
+    "How often to pick up changes made in other apps": {
+        "How often to pick up changes made in other apps": "Hoe vaak wijzigingen uit andere apps worden opgehaald"
+    },
+    "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": {
+        "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": "In de balk als er geen timer loopt en op de Control Center-tegel. Schakel uit om het buiten schermafbeeldingen en opnames te houden."
+    },
+    "In the popout header": {
+        "In the popout header": "In de kop van het pop-upvenster"
+    },
+    "Keep projects and tags": {
+        "Keep projects and tags": "Projecten en tags bewaren"
+    },
+    "Label width": {
+        "Label width": "Labelbreedte"
+    },
+    "Log requests": {
+        "Log requests": "Verzoeken loggen"
+    },
+    "Longer descriptions and project names are cut off with an ellipsis": {
+        "Longer descriptions and project names are cut off with an ellipsis": "Langere beschrijvingen en projectnamen worden afgekapt met een beletselteken"
+    },
+    "Medium": {
+        "Medium": "Middel"
+    },
+    "Monday": {
+        "Monday": "Maandag"
+    },
+    "Narrow": {
+        "Narrow": "Smal"
+    },
+    "New timers and entries start as billable. Also remembered when you switch it on the timer.": {
+        "New timers and entries start as billable. Also remembered when you switch it on the timer.": "Nieuwe timers en registraties zijn standaard declarabel. Wordt ook onthouden als je het op de timer omschakelt."
+    },
+    "No matching tags": {
+        "No matching tags": "Geen overeenkomende tags"
+    },
+    "No project": {
+        "No project": "Geen project"
+    },
+    "No task": {
+        "No task": "Geen taak"
+    },
+    "No time entries yet": {
+        "No time entries yet": "Nog geen tijdregistraties"
+    },
+    "No timer is running": {
+        "No timer is running": "Er loopt geen timer"
+    },
+    "Non-billable": {
+        "Non-billable": "Niet declarabel"
+    },
+    "Not connected to the time tracking service": {
+        "Not connected to the time tracking service": "Niet verbonden met de tijdregistratiedienst"
+    },
+    "Not tracking": {
+        "Not tracking": "Niet aan het registreren"
+    },
+    "Not tracking · today %1": {
+        "Not tracking · today %1": "Niet aan het registreren · vandaag %1"
+    },
+    "Off": {
+        "Off": "Uit"
+    },
+    "Open settings": {
+        "Open settings": "Instellingen openen"
+    },
+    "Popout": {
+        "Popout": "Pop-upvenster"
+    },
+    "Preselected for new timers and quick starts (right click on the bar, IPC)": {
+        "Preselected for new timers and quick starts (right click on the bar, IPC)": "Vooraf geselecteerd voor nieuwe timers en snelstarts (rechtsklik op de balk, IPC)"
+    },
+    "Project": {
+        "Project": "Project"
+    },
+    "Project field": {
+        "Project field": "Projectveld"
+    },
+    "Reconnect": {
+        "Reconnect": "Opnieuw verbinden"
+    },
+    "Retry": {
+        "Retry": "Opnieuw proberen"
+    },
+    "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": {
+        "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": "Rechtsklik op de balkwidget om de timer te starten of te stoppen. Opdrachten: dms ipc call timetracker toggle | start <description> | stop | continueLast | status"
+    },
+    "Save": {
+        "Save": "Opslaan"
+    },
+    "Search tags": {
+        "Search tags": "Tags zoeken"
+    },
+    "Select a project": {
+        "Select a project": "Selecteer een project"
+    },
+    "Select tags": {
+        "Select tags": "Selecteer tags"
+    },
+    "Service": {
+        "Service": "Dienst"
+    },
+    "Settings": {
+        "Settings": "Instellingen"
+    },
+    "Show description": {
+        "Show description": "Beschrijving tonen"
+    },
+    "Show project": {
+        "Show project": "Project tonen"
+    },
+    "Show today's and this week's totals": {
+        "Show today's and this week's totals": "Totalen van vandaag en deze week tonen"
+    },
+    "Show today's total": {
+        "Show today's total": "Totaal van vandaag tonen"
+    },
+    "Show what you're working on next to the running time": {
+        "Show what you're working on next to the running time": "Toon waaraan je werkt naast de lopende tijd"
+    },
+    "Something went wrong": {
+        "Something went wrong": "Er is iets misgegaan"
+    },
+    "Start": {
+        "Start": "Start"
+    },
+    "Started at %1": {
+        "Started at %1": "Gestart om %1"
+    },
+    "Stop": {
+        "Stop": "Stop"
+    },
+    "Sunday": {
+        "Sunday": "Zondag"
+    },
+    "Sync interval": {
+        "Sync interval": "Synchronisatie-interval"
+    },
+    "Sync now": {
+        "Sync now": "Nu synchroniseren"
+    },
+    "Tags": {
+        "Tags": "Tags"
+    },
+    "Tags field": {
+        "Tags field": "Tagveld"
+    },
+    "Task": {
+        "Task": "Taak"
+    },
+    "The end must be after the start": {
+        "The end must be after the start": "Het einde moet na het begin liggen"
+    },
+    "The entry no longer exists": {
+        "The entry no longer exists": "De registratie bestaat niet meer"
+    },
+    "The service is unreachable": {
+        "The service is unreachable": "De dienst is onbereikbaar"
+    },
+    "The start time can't be in the future": {
+        "The start time can't be in the future": "De starttijd kan niet in de toekomst liggen"
+    },
+    "The Time Tracker background service isn't running. Re-enable the plugin.": {
+        "The Time Tracker background service isn't running. Re-enable the plugin.": "De achtergronddienst van Time Tracker draait niet. Schakel de plug-in opnieuw in."
+    },
+    "This workspace requires a description": {
+        "This workspace requires a description": "Deze werkruimte vereist een beschrijving"
+    },
+    "This workspace requires a project": {
+        "This workspace requires a project": "Deze werkruimte vereist een project"
+    },
+    "This workspace requires a task": {
+        "This workspace requires a task": "Deze werkruimte vereist een taak"
+    },
+    "This workspace requires at least one tag": {
+        "This workspace requires at least one tag": "Deze werkruimte vereist minstens één tag"
+    },
+    "Time Tracker": {
+        "Time Tracker": "Time Tracker"
+    },
+    "Time tracking service to connect to": {
+        "Time tracking service to connect to": "Tijdregistratiedienst om mee te verbinden"
+    },
+    "Today": {
+        "Today": "Vandaag"
+    },
+    "Today %1 · This week %2": {
+        "Today %1 · This week %2": "Vandaag %1 · Deze week %2"
+    },
+    "Too many requests, try again later": {
+        "Too many requests, try again later": "Te veel verzoeken, probeer het later opnieuw"
+    },
+    "Tracking": {
+        "Tracking": "Registratie"
+    },
+    "Troubleshooting": {
+        "Troubleshooting": "Probleemoplossing"
+    },
+    "Very narrow": {
+        "Very narrow": "Zeer smal"
+    },
+    "Week starts on": {
+        "Week starts on": "Eerste dag van de week"
+    },
+    "What are you working on?": {
+        "What are you working on?": "Waar werk je aan?"
+    },
+    "What are you working on? (required)": {
+        "What are you working on? (required)": "Waar werk je aan? (verplicht)"
+    },
+    "Where entries are tracked": {
+        "Where entries are tracked": "Waar registraties worden bijgehouden"
+    },
+    "Wide": {
+        "Wide": "Breed"
+    },
+    "Workspace": {
+        "Workspace": "Werkruimte"
+    },
+    "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": {
+        "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": "Schrijft elk verzoek aan de dienst, met status en duur, naar het shell-log. De API-sleutel wordt nooit gelogd."
+    },
+    "Yesterday": {
+        "Yesterday": "Gisteren"
+    }
+}

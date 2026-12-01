@@ -35,7 +35,7 @@ Works with **Clockify** today. Services are plugged in through adapters, so othe
 - **Control Center tile** — status and a start/stop toggle.
 - **IPC** — script it or bind keys: see [Commands](#commands).
 - **Sync** — picks up timers started in the web or mobile app (default every minute).
-- **Localized** — English, Russian, Ukrainian; follows the DMS locale.
+- **Localized** — English, Chinese (Simplified and Traditional), Dutch, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish and Ukrainian; follows the DMS locale.
 
 ## Requirements
 

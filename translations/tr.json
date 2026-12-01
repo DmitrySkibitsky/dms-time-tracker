@@ -1,0 +1,413 @@
+{
+    "(no description)": {
+        "(no description)": "(açıklama yok)"
+    },
+    "1 day": {
+        "1 day": "1 gün"
+    },
+    "1 hour": {
+        "1 hour": "1 saat"
+    },
+    "1 minute": {
+        "1 minute": "1 dakika"
+    },
+    "1 week": {
+        "1 week": "1 hafta"
+    },
+    "14 days": {
+        "14 days": "14 gün"
+    },
+    "15 minutes": {
+        "15 minutes": "15 dakika"
+    },
+    "2 minutes": {
+        "2 minutes": "2 dakika"
+    },
+    "30 days": {
+        "30 days": "30 gün"
+    },
+    "30 seconds": {
+        "30 seconds": "30 saniye"
+    },
+    "5 minutes": {
+        "5 minutes": "5 dakika"
+    },
+    "7 days": {
+        "7 days": "7 gün"
+    },
+    "Account name": {
+        "Account name": "Hesap adı"
+    },
+    "Account: %1": {
+        "Account: %1": "Hesap: %1"
+    },
+    "Accounts": {
+        "Accounts": "Hesaplar"
+    },
+    "Active account": {
+        "Active account": "Etkin hesap"
+    },
+    "Add account": {
+        "Add account": "Hesap ekle"
+    },
+    "Add time entry": {
+        "Add time entry": "Zaman kaydı ekle"
+    },
+    "Also switchable from the popout header": {
+        "Also switchable from the popout header": "Açılır pencerenin başlığından da değiştirilebilir"
+    },
+    "API key": {
+        "API key": "API anahtarı"
+    },
+    "API URL": {
+        "API URL": "API URL'si"
+    },
+    "Authentication failed: check the API key": {
+        "Authentication failed: check the API key": "Kimlik doğrulama başarısız: API anahtarını kontrol edin"
+    },
+    "Bar": {
+        "Bar": "Çubuk"
+    },
+    "Billable": {
+        "Billable": "Faturalandırılabilir"
+    },
+    "Billable button": {
+        "Billable button": "Faturalandırılabilir düğmesi"
+    },
+    "Billable by default": {
+        "Billable by default": "Varsayılan olarak faturalandırılabilir"
+    },
+    "Cancel": {
+        "Cancel": "İptal"
+    },
+    "Change only for regional or self-hosted Clockify instances.": {
+        "Change only for regional or self-hosted Clockify instances.": "Yalnızca bölgesel veya kendi sunucunuzda barındırılan Clockify kurulumları için değiştirin."
+    },
+    "Clear cache": {
+        "Clear cache": "Önbelleği temizle"
+    },
+    "Click again to delete": {
+        "Click again to delete": "Silmek için tekrar tıklayın"
+    },
+    "Click again to delete this account": {
+        "Click again to delete this account": "Bu hesabı silmek için tekrar tıklayın"
+    },
+    "Click again to discard the timer": {
+        "Click again to discard the timer": "Zamanlayıcıyı iptal etmek için tekrar tıklayın"
+    },
+    "Connect first to choose a workspace and a default project.": {
+        "Connect first to choose a workspace and a default project.": "Çalışma alanı ve varsayılan proje seçmek için önce bağlanın."
+    },
+    "Connect your time tracking account in the plugin settings.": {
+        "Connect your time tracking account in the plugin settings.": "Zaman takibi hesabınızı eklenti ayarlarından bağlayın."
+    },
+    "Connected as %1": {
+        "Connected as %1": "%1 olarak bağlandı"
+    },
+    "Connecting…": {
+        "Connecting…": "Bağlanıyor…"
+    },
+    "Continue": {
+        "Continue": "Devam et"
+    },
+    "Date": {
+        "Date": "Tarih"
+    },
+    "Days of entries shown in the popout": {
+        "Days of entries shown in the popout": "Açılır pencerede gösterilen kayıtların gün sayısı"
+    },
+    "Default project": {
+        "Default project": "Varsayılan proje"
+    },
+    "Default task": {
+        "Default task": "Varsayılan görev"
+    },
+    "Delete": {
+        "Delete": "Sil"
+    },
+    "Delete account": {
+        "Delete account": "Hesabı sil"
+    },
+    "Description": {
+        "Description": "Açıklama"
+    },
+    "Discard timer": {
+        "Discard timer": "Zamanlayıcıyı iptal et"
+    },
+    "Duplicate": {
+        "Duplicate": "Çoğalt"
+    },
+    "Duration": {
+        "Duration": "Süre"
+    },
+    "e.g. Work": {
+        "e.g. Work": "ör. İş"
+    },
+    "Edit": {
+        "Edit": "Düzenle"
+    },
+    "Edit time entry": {
+        "Edit time entry": "Zaman kaydını düzenle"
+    },
+    "Enable the plugin to connect.": {
+        "Enable the plugin to connect.": "Bağlanmak için eklentiyi etkinleştirin."
+    },
+    "End": {
+        "End": "Bitiş"
+    },
+    "Enter a valid end time": {
+        "Enter a valid end time": "Geçerli bir bitiş saati girin"
+    },
+    "Enter a valid start time": {
+        "Enter a valid start time": "Geçerli bir başlangıç saati girin"
+    },
+    "Enter an end time": {
+        "Enter an end time": "Bir bitiş saati girin"
+    },
+    "Enter the date as YYYY-MM-DD": {
+        "Enter the date as YYYY-MM-DD": "Tarihi YYYY-AA-GG biçiminde girin"
+    },
+    "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": {
+        "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": "Bu hesabın projelerini, etiketlerini ve görevlerini yeniden alır; örneğin bir proje ekledikten sonra."
+    },
+    "Fill in the required fields to connect.": {
+        "Fill in the required fields to connect.": "Bağlanmak için zorunlu alanları doldurun."
+    },
+    "Generate it in Clockify → Profile settings → API → Generate.": {
+        "Generate it in Clockify → Profile settings → API → Generate.": "Clockify → Profile settings → API → Generate yolundan oluşturun."
+    },
+    "Hidden fields still use their defaults: the default project and the billable setting above.": {
+        "Hidden fields still use their defaults: the default project and the billable setting above.": "Gizli alanlar yine de varsayılan değerlerini kullanır: yukarıdaki varsayılan proje ve faturalandırma ayarı."
+    },
+    "History": {
+        "History": "Geçmiş"
+    },
+    "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
+        "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "Bu hesabın projelerinin, etiketlerinin ve görevlerinin, kabuk yeniden başlatıldıktan sonra da ne kadar süre yeniden kullanılacağı. Daha uzun bir süre, Clockify Free gibi API sınırı düşük planlarda istek sayısını azaltır."
+    },
+    "How often to pick up changes made in other apps": {
+        "How often to pick up changes made in other apps": "Diğer uygulamalarda yapılan değişikliklerin ne sıklıkla alınacağı"
+    },
+    "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": {
+        "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": "Zamanlayıcı çalışmıyorken çubukta ve Control Center kutucuğunda. Ekran görüntülerinde ve kayıtlarda görünmemesi için kapatın."
+    },
+    "In the popout header": {
+        "In the popout header": "Açılır pencerenin başlığında"
+    },
+    "Keep projects and tags": {
+        "Keep projects and tags": "Projeleri ve etiketleri sakla"
+    },
+    "Label width": {
+        "Label width": "Etiket genişliği"
+    },
+    "Log requests": {
+        "Log requests": "İstekleri günlüğe kaydet"
+    },
+    "Longer descriptions and project names are cut off with an ellipsis": {
+        "Longer descriptions and project names are cut off with an ellipsis": "Daha uzun açıklamalar ve proje adları üç noktayla kısaltılır"
+    },
+    "Medium": {
+        "Medium": "Orta"
+    },
+    "Monday": {
+        "Monday": "Pazartesi"
+    },
+    "Narrow": {
+        "Narrow": "Dar"
+    },
+    "New timers and entries start as billable. Also remembered when you switch it on the timer.": {
+        "New timers and entries start as billable. Also remembered when you switch it on the timer.": "Yeni zamanlayıcılar ve kayıtlar faturalandırılabilir olarak başlar. Zamanlayıcıda değiştirdiğinizde de hatırlanır."
+    },
+    "No matching tags": {
+        "No matching tags": "Eşleşen etiket yok"
+    },
+    "No project": {
+        "No project": "Proje yok"
+    },
+    "No task": {
+        "No task": "Görev yok"
+    },
+    "No time entries yet": {
+        "No time entries yet": "Henüz zaman kaydı yok"
+    },
+    "No timer is running": {
+        "No timer is running": "Çalışan zamanlayıcı yok"
+    },
+    "Non-billable": {
+        "Non-billable": "Faturalandırılamaz"
+    },
+    "Not connected to the time tracking service": {
+        "Not connected to the time tracking service": "Zaman takibi hizmetine bağlı değil"
+    },
+    "Not tracking": {
+        "Not tracking": "Takip edilmiyor"
+    },
+    "Not tracking · today %1": {
+        "Not tracking · today %1": "Takip edilmiyor · bugün %1"
+    },
+    "Off": {
+        "Off": "Kapalı"
+    },
+    "Open settings": {
+        "Open settings": "Ayarları aç"
+    },
+    "Popout": {
+        "Popout": "Açılır pencere"
+    },
+    "Preselected for new timers and quick starts (right click on the bar, IPC)": {
+        "Preselected for new timers and quick starts (right click on the bar, IPC)": "Yeni zamanlayıcılar ve hızlı başlatmalar için önceden seçilir (çubuğa sağ tıklama, IPC)"
+    },
+    "Project": {
+        "Project": "Proje"
+    },
+    "Project field": {
+        "Project field": "Proje alanı"
+    },
+    "Reconnect": {
+        "Reconnect": "Yeniden bağlan"
+    },
+    "Retry": {
+        "Retry": "Yeniden dene"
+    },
+    "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": {
+        "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": "Zamanlayıcıyı başlatmak veya durdurmak için çubuktaki widget'a sağ tıklayın. Komutlar: dms ipc call timetracker toggle | start <description> | stop | continueLast | status"
+    },
+    "Save": {
+        "Save": "Kaydet"
+    },
+    "Search tags": {
+        "Search tags": "Etiket ara"
+    },
+    "Select a project": {
+        "Select a project": "Bir proje seçin"
+    },
+    "Select tags": {
+        "Select tags": "Etiketleri seçin"
+    },
+    "Service": {
+        "Service": "Hizmet"
+    },
+    "Settings": {
+        "Settings": "Ayarlar"
+    },
+    "Show description": {
+        "Show description": "Açıklamayı göster"
+    },
+    "Show project": {
+        "Show project": "Projeyi göster"
+    },
+    "Show today's and this week's totals": {
+        "Show today's and this week's totals": "Bugünün ve bu haftanın toplamlarını göster"
+    },
+    "Show today's total": {
+        "Show today's total": "Bugünün toplamını göster"
+    },
+    "Show what you're working on next to the running time": {
+        "Show what you're working on next to the running time": "Üzerinde çalıştığınız işi geçen sürenin yanında gösterin"
+    },
+    "Something went wrong": {
+        "Something went wrong": "Bir şeyler ters gitti"
+    },
+    "Start": {
+        "Start": "Başlat"
+    },
+    "Started at %1": {
+        "Started at %1": "Başlangıç: %1"
+    },
+    "Stop": {
+        "Stop": "Durdur"
+    },
+    "Sunday": {
+        "Sunday": "Pazar"
+    },
+    "Sync interval": {
+        "Sync interval": "Eşitleme aralığı"
+    },
+    "Sync now": {
+        "Sync now": "Şimdi eşitle"
+    },
+    "Tags": {
+        "Tags": "Etiketler"
+    },
+    "Tags field": {
+        "Tags field": "Etiket alanı"
+    },
+    "Task": {
+        "Task": "Görev"
+    },
+    "The end must be after the start": {
+        "The end must be after the start": "Bitiş, başlangıçtan sonra olmalıdır"
+    },
+    "The entry no longer exists": {
+        "The entry no longer exists": "Kayıt artık mevcut değil"
+    },
+    "The service is unreachable": {
+        "The service is unreachable": "Hizmete ulaşılamıyor"
+    },
+    "The start time can't be in the future": {
+        "The start time can't be in the future": "Başlangıç saati gelecekte olamaz"
+    },
+    "The Time Tracker background service isn't running. Re-enable the plugin.": {
+        "The Time Tracker background service isn't running. Re-enable the plugin.": "Time Tracker arka plan hizmeti çalışmıyor. Eklentiyi yeniden etkinleştirin."
+    },
+    "This workspace requires a description": {
+        "This workspace requires a description": "Bu çalışma alanı bir açıklama gerektiriyor"
+    },
+    "This workspace requires a project": {
+        "This workspace requires a project": "Bu çalışma alanı bir proje gerektiriyor"
+    },
+    "This workspace requires a task": {
+        "This workspace requires a task": "Bu çalışma alanı bir görev gerektiriyor"
+    },
+    "This workspace requires at least one tag": {
+        "This workspace requires at least one tag": "Bu çalışma alanı en az bir etiket gerektiriyor"
+    },
+    "Time Tracker": {
+        "Time Tracker": "Time Tracker"
+    },
+    "Time tracking service to connect to": {
+        "Time tracking service to connect to": "Bağlanılacak zaman takibi hizmeti"
+    },
+    "Today": {
+        "Today": "Bugün"
+    },
+    "Today %1 · This week %2": {
+        "Today %1 · This week %2": "Bugün %1 · Bu hafta %2"
+    },
+    "Too many requests, try again later": {
+        "Too many requests, try again later": "Çok fazla istek, daha sonra tekrar deneyin"
+    },
+    "Tracking": {
+        "Tracking": "Takip"
+    },
+    "Troubleshooting": {
+        "Troubleshooting": "Sorun giderme"
+    },
+    "Very narrow": {
+        "Very narrow": "Çok dar"
+    },
+    "Week starts on": {
+        "Week starts on": "Haftanın ilk günü"
+    },
+    "What are you working on?": {
+        "What are you working on?": "Ne üzerinde çalışıyorsunuz?"
+    },
+    "What are you working on? (required)": {
+        "What are you working on? (required)": "Ne üzerinde çalışıyorsunuz? (zorunlu)"
+    },
+    "Where entries are tracked": {
+        "Where entries are tracked": "Kayıtların tutulduğu yer"
+    },
+    "Wide": {
+        "Wide": "Geniş"
+    },
+    "Workspace": {
+        "Workspace": "Çalışma alanı"
+    },
+    "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": {
+        "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": "Hizmete yapılan her isteği, durumunu ve süresini kabuk günlüğüne yazar. API anahtarı asla günlüğe kaydedilmez."
+    },
+    "Yesterday": {
+        "Yesterday": "Dün"
+    }
+}

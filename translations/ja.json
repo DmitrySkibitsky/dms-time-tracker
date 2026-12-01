@@ -1,0 +1,413 @@
+{
+    "(no description)": {
+        "(no description)": "（説明なし）"
+    },
+    "1 day": {
+        "1 day": "1 日"
+    },
+    "1 hour": {
+        "1 hour": "1 時間"
+    },
+    "1 minute": {
+        "1 minute": "1 分"
+    },
+    "1 week": {
+        "1 week": "1 週間"
+    },
+    "14 days": {
+        "14 days": "14 日"
+    },
+    "15 minutes": {
+        "15 minutes": "15 分"
+    },
+    "2 minutes": {
+        "2 minutes": "2 分"
+    },
+    "30 days": {
+        "30 days": "30 日"
+    },
+    "30 seconds": {
+        "30 seconds": "30 秒"
+    },
+    "5 minutes": {
+        "5 minutes": "5 分"
+    },
+    "7 days": {
+        "7 days": "7 日"
+    },
+    "Account name": {
+        "Account name": "アカウント名"
+    },
+    "Account: %1": {
+        "Account: %1": "アカウント: %1"
+    },
+    "Accounts": {
+        "Accounts": "アカウント"
+    },
+    "Active account": {
+        "Active account": "使用中のアカウント"
+    },
+    "Add account": {
+        "Add account": "アカウントを追加"
+    },
+    "Add time entry": {
+        "Add time entry": "時間エントリーを追加"
+    },
+    "Also switchable from the popout header": {
+        "Also switchable from the popout header": "ポップアウトのヘッダーからも切り替えられます"
+    },
+    "API key": {
+        "API key": "API キー"
+    },
+    "API URL": {
+        "API URL": "API URL"
+    },
+    "Authentication failed: check the API key": {
+        "Authentication failed: check the API key": "認証に失敗しました: API キーを確認してください"
+    },
+    "Bar": {
+        "Bar": "バー"
+    },
+    "Billable": {
+        "Billable": "請求可能"
+    },
+    "Billable button": {
+        "Billable button": "請求可能ボタン"
+    },
+    "Billable by default": {
+        "Billable by default": "デフォルトで請求可能"
+    },
+    "Cancel": {
+        "Cancel": "キャンセル"
+    },
+    "Change only for regional or self-hosted Clockify instances.": {
+        "Change only for regional or self-hosted Clockify instances.": "リージョン版またはセルフホストの Clockify インスタンスを使う場合のみ変更してください。"
+    },
+    "Clear cache": {
+        "Clear cache": "キャッシュをクリア"
+    },
+    "Click again to delete": {
+        "Click again to delete": "もう一度クリックすると削除します"
+    },
+    "Click again to delete this account": {
+        "Click again to delete this account": "もう一度クリックするとこのアカウントを削除します"
+    },
+    "Click again to discard the timer": {
+        "Click again to discard the timer": "もう一度クリックするとタイマーを破棄します"
+    },
+    "Connect first to choose a workspace and a default project.": {
+        "Connect first to choose a workspace and a default project.": "ワークスペースとデフォルトのプロジェクトを選ぶには、まず接続してください。"
+    },
+    "Connect your time tracking account in the plugin settings.": {
+        "Connect your time tracking account in the plugin settings.": "プラグイン設定で時間管理サービスのアカウントを接続してください。"
+    },
+    "Connected as %1": {
+        "Connected as %1": "%1 として接続済み"
+    },
+    "Connecting…": {
+        "Connecting…": "接続中…"
+    },
+    "Continue": {
+        "Continue": "再開"
+    },
+    "Date": {
+        "Date": "日付"
+    },
+    "Days of entries shown in the popout": {
+        "Days of entries shown in the popout": "ポップアウトに表示するエントリーの日数"
+    },
+    "Default project": {
+        "Default project": "デフォルトのプロジェクト"
+    },
+    "Default task": {
+        "Default task": "デフォルトのタスク"
+    },
+    "Delete": {
+        "Delete": "削除"
+    },
+    "Delete account": {
+        "Delete account": "アカウントを削除"
+    },
+    "Description": {
+        "Description": "説明"
+    },
+    "Discard timer": {
+        "Discard timer": "タイマーを破棄"
+    },
+    "Duplicate": {
+        "Duplicate": "複製"
+    },
+    "Duration": {
+        "Duration": "所要時間"
+    },
+    "e.g. Work": {
+        "e.g. Work": "例: 仕事"
+    },
+    "Edit": {
+        "Edit": "編集"
+    },
+    "Edit time entry": {
+        "Edit time entry": "時間エントリーを編集"
+    },
+    "Enable the plugin to connect.": {
+        "Enable the plugin to connect.": "接続するにはプラグインを有効にしてください。"
+    },
+    "End": {
+        "End": "終了"
+    },
+    "Enter a valid end time": {
+        "Enter a valid end time": "有効な終了時刻を入力してください"
+    },
+    "Enter a valid start time": {
+        "Enter a valid start time": "有効な開始時刻を入力してください"
+    },
+    "Enter an end time": {
+        "Enter an end time": "終了時刻を入力してください"
+    },
+    "Enter the date as YYYY-MM-DD": {
+        "Enter the date as YYYY-MM-DD": "日付を YYYY-MM-DD 形式で入力してください"
+    },
+    "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": {
+        "Fetch this account's projects, tags and tasks again, e.g. after adding a project.": "このアカウントのプロジェクト、タグ、タスクを再取得します（プロジェクトを追加した後など）。"
+    },
+    "Fill in the required fields to connect.": {
+        "Fill in the required fields to connect.": "接続するには必須項目を入力してください。"
+    },
+    "Generate it in Clockify → Profile settings → API → Generate.": {
+        "Generate it in Clockify → Profile settings → API → Generate.": "Clockify → プロフィール設定 → API → Generate で生成します。"
+    },
+    "Hidden fields still use their defaults: the default project and the billable setting above.": {
+        "Hidden fields still use their defaults: the default project and the billable setting above.": "非表示のフィールドにもデフォルト値が使われます: 上記のデフォルトのプロジェクトと請求可能の設定です。"
+    },
+    "History": {
+        "History": "履歴"
+    },
+    "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": {
+        "How long this account's projects, tags and tasks are reused, also across shell restarts. A longer time saves requests on plans with a low API limit, e.g. Clockify Free.": "このアカウントのプロジェクト、タグ、タスクを再利用する期間です（シェルの再起動後も保持されます）。期間を長くすると、Clockify Free など API の上限が低いプランでリクエストを節約できます。"
+    },
+    "How often to pick up changes made in other apps": {
+        "How often to pick up changes made in other apps": "他のアプリでの変更を取り込む間隔"
+    },
+    "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": {
+        "In the bar while no timer runs and on the Control Center tile. Turn off to keep it out of screenshots and recordings.": "タイマー停止中のバーと Control Center のタイルに表示されます。スクリーンショットや録画に映したくない場合はオフにしてください。"
+    },
+    "In the popout header": {
+        "In the popout header": "ポップアウトのヘッダーに表示"
+    },
+    "Keep projects and tags": {
+        "Keep projects and tags": "プロジェクトとタグの保持期間"
+    },
+    "Label width": {
+        "Label width": "ラベルの幅"
+    },
+    "Log requests": {
+        "Log requests": "リクエストをログに記録"
+    },
+    "Longer descriptions and project names are cut off with an ellipsis": {
+        "Longer descriptions and project names are cut off with an ellipsis": "長い説明やプロジェクト名は省略記号で切り詰められます"
+    },
+    "Medium": {
+        "Medium": "中"
+    },
+    "Monday": {
+        "Monday": "月曜日"
+    },
+    "Narrow": {
+        "Narrow": "狭い"
+    },
+    "New timers and entries start as billable. Also remembered when you switch it on the timer.": {
+        "New timers and entries start as billable. Also remembered when you switch it on the timer.": "新しいタイマーとエントリーは請求可能として開始されます。タイマーで切り替えた場合もその設定が記憶されます。"
+    },
+    "No matching tags": {
+        "No matching tags": "一致するタグはありません"
+    },
+    "No project": {
+        "No project": "プロジェクトなし"
+    },
+    "No task": {
+        "No task": "タスクなし"
+    },
+    "No time entries yet": {
+        "No time entries yet": "時間エントリーはまだありません"
+    },
+    "No timer is running": {
+        "No timer is running": "実行中のタイマーはありません"
+    },
+    "Non-billable": {
+        "Non-billable": "請求不可"
+    },
+    "Not connected to the time tracking service": {
+        "Not connected to the time tracking service": "時間管理サービスに接続されていません"
+    },
+    "Not tracking": {
+        "Not tracking": "記録していません"
+    },
+    "Not tracking · today %1": {
+        "Not tracking · today %1": "記録していません · 今日 %1"
+    },
+    "Off": {
+        "Off": "オフ"
+    },
+    "Open settings": {
+        "Open settings": "設定を開く"
+    },
+    "Popout": {
+        "Popout": "ポップアウト"
+    },
+    "Preselected for new timers and quick starts (right click on the bar, IPC)": {
+        "Preselected for new timers and quick starts (right click on the bar, IPC)": "新しいタイマーとクイックスタート（バーの右クリック、IPC）で事前に選択されます"
+    },
+    "Project": {
+        "Project": "プロジェクト"
+    },
+    "Project field": {
+        "Project field": "プロジェクト欄"
+    },
+    "Reconnect": {
+        "Reconnect": "再接続"
+    },
+    "Retry": {
+        "Retry": "再試行"
+    },
+    "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": {
+        "Right click the bar widget to start or stop the timer. Commands: dms ipc call timetracker toggle | start <description> | stop | continueLast | status": "バーのウィジェットを右クリックするとタイマーを開始・停止できます。コマンド: dms ipc call timetracker toggle | start <description> | stop | continueLast | status"
+    },
+    "Save": {
+        "Save": "保存"
+    },
+    "Search tags": {
+        "Search tags": "タグを検索"
+    },
+    "Select a project": {
+        "Select a project": "プロジェクトを選択"
+    },
+    "Select tags": {
+        "Select tags": "タグを選択"
+    },
+    "Service": {
+        "Service": "サービス"
+    },
+    "Settings": {
+        "Settings": "設定"
+    },
+    "Show description": {
+        "Show description": "説明を表示"
+    },
+    "Show project": {
+        "Show project": "プロジェクトを表示"
+    },
+    "Show today's and this week's totals": {
+        "Show today's and this week's totals": "今日と今週の合計を表示"
+    },
+    "Show today's total": {
+        "Show today's total": "今日の合計を表示"
+    },
+    "Show what you're working on next to the running time": {
+        "Show what you're working on next to the running time": "経過時間の横に作業内容を表示します"
+    },
+    "Something went wrong": {
+        "Something went wrong": "問題が発生しました"
+    },
+    "Start": {
+        "Start": "開始"
+    },
+    "Started at %1": {
+        "Started at %1": "%1 に開始"
+    },
+    "Stop": {
+        "Stop": "停止"
+    },
+    "Sunday": {
+        "Sunday": "日曜日"
+    },
+    "Sync interval": {
+        "Sync interval": "同期間隔"
+    },
+    "Sync now": {
+        "Sync now": "今すぐ同期"
+    },
+    "Tags": {
+        "Tags": "タグ"
+    },
+    "Tags field": {
+        "Tags field": "タグ欄"
+    },
+    "Task": {
+        "Task": "タスク"
+    },
+    "The end must be after the start": {
+        "The end must be after the start": "終了は開始より後にしてください"
+    },
+    "The entry no longer exists": {
+        "The entry no longer exists": "このエントリーはもう存在しません"
+    },
+    "The service is unreachable": {
+        "The service is unreachable": "サービスに接続できません"
+    },
+    "The start time can't be in the future": {
+        "The start time can't be in the future": "開始時刻を未来にすることはできません"
+    },
+    "The Time Tracker background service isn't running. Re-enable the plugin.": {
+        "The Time Tracker background service isn't running. Re-enable the plugin.": "Time Tracker のバックグラウンドサービスが実行されていません。プラグインを有効にし直してください。"
+    },
+    "This workspace requires a description": {
+        "This workspace requires a description": "このワークスペースでは説明が必須です"
+    },
+    "This workspace requires a project": {
+        "This workspace requires a project": "このワークスペースではプロジェクトが必須です"
+    },
+    "This workspace requires a task": {
+        "This workspace requires a task": "このワークスペースではタスクが必須です"
+    },
+    "This workspace requires at least one tag": {
+        "This workspace requires at least one tag": "このワークスペースではタグが 1 つ以上必要です"
+    },
+    "Time Tracker": {
+        "Time Tracker": "Time Tracker"
+    },
+    "Time tracking service to connect to": {
+        "Time tracking service to connect to": "接続する時間管理サービス"
+    },
+    "Today": {
+        "Today": "今日"
+    },
+    "Today %1 · This week %2": {
+        "Today %1 · This week %2": "今日 %1 · 今週 %2"
+    },
+    "Too many requests, try again later": {
+        "Too many requests, try again later": "リクエストが多すぎます。しばらくしてから再試行してください"
+    },
+    "Tracking": {
+        "Tracking": "時間記録"
+    },
+    "Troubleshooting": {
+        "Troubleshooting": "トラブルシューティング"
+    },
+    "Very narrow": {
+        "Very narrow": "とても狭い"
+    },
+    "Week starts on": {
+        "Week starts on": "週の始まり"
+    },
+    "What are you working on?": {
+        "What are you working on?": "何に取り組んでいますか？"
+    },
+    "What are you working on? (required)": {
+        "What are you working on? (required)": "何に取り組んでいますか？（必須）"
+    },
+    "Where entries are tracked": {
+        "Where entries are tracked": "エントリーを記録する場所"
+    },
+    "Wide": {
+        "Wide": "広い"
+    },
+    "Workspace": {
+        "Workspace": "ワークスペース"
+    },
+    "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": {
+        "Writes every request to the service, its status and duration to the shell log. The API key is never logged.": "サービスへの各リクエストとそのステータス、所要時間をシェルのログに書き込みます。API キーは記録されません。"
+    },
+    "Yesterday": {
+        "Yesterday": "昨日"
+    }
+}
