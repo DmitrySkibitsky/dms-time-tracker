@@ -1,6 +1,6 @@
 {
   "name": "dms-time-tracker",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Time tracking plugin for DMS (Dux Modular Shell) with pluggable providers (Clockify first)",
   "license": "MIT",
